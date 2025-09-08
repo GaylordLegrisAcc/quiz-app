@@ -1,0 +1,1962 @@
+[
+    {
+        "id": 1,
+        "question": "Quelle est l'allure naturelle la plus lente du cheval ?",
+        "propositions": [
+            "Le trot",
+            "Le galop",
+            "Le pas",
+            "L'amble"
+        ],
+        "reponse": "Le pas",
+        "difficulty": 1,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le pas est l'allure naturelle fondamentale à quatre temps, et la plus lente. Le trot est une allure intermédiaire plus rapide (deux temps), et le galop est l'allure la plus rapide (trois temps). L'amble est une allure spécifique, qui n'est pas considérée comme l'une des trois allures naturelles de base."
+    },
+    {
+        "id": 2,
+        "question": "Sur quelle partie de l'équipement, placée sur le dos du cheval, le cavalier s'assoit-il ?",
+        "propositions": [
+            "Le tapis",
+            "La selle",
+            "Le licol",
+            "La couverture"
+        ],
+        "reponse": "La selle",
+        "difficulty": 1,
+        "theme": "Techniques d’équitation",
+        "explanation": "La selle est la pièce de harnachement sur laquelle le cavalier s'assoit. Le tapis se place sous la selle pour protéger le dos du cheval, le licol sert à tenir ou attacher le cheval à pied, et la couverture le protège du froid ou des insectes au repos."
+    },
+    {
+        "id": 3,
+        "question": "Que tient le cavalier dans ses mains pour diriger le cheval ?",
+        "propositions": [
+            "Les étriers",
+            "La cravache",
+            "La longe",
+            "Les rênes"
+        ],
+        "reponse": "Les rênes",
+        "difficulty": 1,
+        "theme": "Techniques d’équitation",
+        "explanation": "Les rênes sont reliées au mors dans la bouche du cheval et permettent au cavalier de le diriger. Les étriers servent d'appui pour les pieds, la cravache est une aide artificielle pour renforcer l'action des jambes, et la longe est utilisée pour le travail à pied."
+    },
+    {
+        "id": 4,
+        "question": "Dans quoi le cavalier place-t-il ses pieds pour avoir de l'équilibre ?",
+        "propositions": [
+            "Les éperons",
+            "Les guêtres",
+            "Les étriers",
+            "Les bottes"
+        ],
+        "reponse": "Les étriers",
+        "difficulty": 2,
+        "theme": "Techniques d’équitation",
+        "explanation": "Les étriers sont les arceaux métalliques suspendus de chaque côté de la selle. Les éperons se fixent aux bottes pour affiner l'action des jambes, les guêtres protègent les membres du cheval, et les bottes sont la chaussure du cavalier."
+    },
+    {
+        "id": 5,
+        "question": "Quelle est l'allure à deux temps, intermédiaire entre le pas et le galop ?",
+        "propositions": [
+            "Le reculer",
+            "L'amble",
+            "Le trot",
+            "Le galop"
+        ],
+        "reponse": "Le trot",
+        "difficulty": 2,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le trot est une allure sautée et symétrique à deux temps. Le reculer est un mouvement en arrière, l'amble est une allure latérale à deux temps, et le galop est une allure à trois temps."
+    },
+    {
+        "id": 6,
+        "question": "Comment s'appelle l'ensemble des soins quotidiens (brossage, nettoyage des sabots) apportés à un cheval ?",
+        "propositions": [
+            "Le pansage",
+            "Le dressage",
+            "Le débourrage",
+            "Le ferrage"
+        ],
+        "reponse": "Le pansage",
+        "difficulty": 2,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le pansage regroupe tous les soins de propreté du cheval. Le dressage est l'éducation du cheval, le débourrage est la première phase de son éducation montée, et le ferrage est la pose de fers sous ses sabots."
+    },
+    {
+        "id": 7,
+        "question": "Quel équipement protège la tête du cavalier en cas de chute ?",
+        "propositions": [
+            "Le gilet de protection",
+            "La bombe",
+            "Les lunettes",
+            "Le mors"
+        ],
+        "reponse": "La bombe",
+        "difficulty": 3,
+        "theme": "Techniques d’équitation",
+        "explanation": "La bombe (ou casque d'équitation) est essentielle pour protéger la tête. Le gilet protège le torse, les lunettes les yeux, et le mors est une partie du filet qui va dans la bouche du cheval."
+    },
+    {
+        "id": 8,
+        "question": "Quelle est l'allure la plus rapide du cheval, qui se décompose en trois temps suivis d'un temps de suspension ?",
+        "propositions": [
+            "Le trot",
+            "Le galop",
+            "Le pas",
+            "La charge"
+        ],
+        "reponse": "Le galop",
+        "difficulty": 3,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le galop est une allure basculée à trois temps, la plus rapide. Le trot et le pas sont plus lents. La charge est une action (un galop très rapide) mais pas une allure fondamentale en tant que telle."
+    },
+    {
+        "id": 9,
+        "question": "Comment appelle-t-on le fait de changer d'allure, par exemple de passer du trot au galop ?",
+        "propositions": [
+            "Une figure",
+            "Une transition",
+            "Un changement de pied",
+            "Une volte"
+        ],
+        "reponse": "Une transition",
+        "difficulty": 3,
+        "theme": "Techniques d’équitation",
+        "explanation": "Une transition est le passage d'une allure à une autre, ou un changement de vitesse dans la même allure. Une figure est un tracé géométrique (volte, diagonale), un changement de pied se fait au galop."
+    },
+    {
+        "id": 10,
+        "question": "En dressage, comment nomme-t-on un cercle de 20 mètres de diamètre ?",
+        "propositions": [
+            "Un rond",
+            "Une volte",
+            "Un doubler",
+            "Une pirouette"
+        ],
+        "reponse": "Une volte",
+        "difficulty": 4,
+        "theme": "Techniques d’équitation",
+        "explanation": "Une volte est un cercle de 20m. Un cercle plus petit est appelé un rond. Un doubler est une figure en ligne droite, et une pirouette est une rotation sur les hanches."
+    },
+    {
+        "id": 11,
+        "question": "Comment appelle-t-on l'ensemble des actions du cavalier (mains, jambes, poids du corps) pour communiquer avec sa monture ?",
+        "propositions": [
+            "La communication",
+            "Le langage équin",
+            "Les aides",
+            "Les signaux"
+        ],
+        "reponse": "Les aides",
+        "difficulty": 4,
+        "theme": "Techniques d’équitation",
+        "explanation": "Les aides sont le vocabulaire technique utilisé par le cavalier pour communiquer ses volontés au cheval. La communication et le langage sont des termes plus généraux, et les signaux est un synonyme moins précis."
+    },
+    {
+        "id": 12,
+        "question": "En saut d'obstacles, comment appelle-t-on une barre qui tombe lorsque le cheval la touche ?",
+        "propositions": [
+            "Un refus",
+            "Une dérobade",
+            "Une faute",
+            "Un échec"
+        ],
+        "reponse": "Une faute",
+        "difficulty": 4,
+        "theme": "Techniques d’équitation",
+        "explanation": "Faire tomber une barre est une faute qui entraîne des points de pénalité. Un refus, c'est quand le cheval s'arrête devant l'obstacle, et une dérobade, quand il l'évite sur le côté."
+    },
+    {
+        "id": 13,
+        "question": "Quel terme désigne la qualité de la position, de la fixité et de l'équilibre du cavalier en selle ?",
+        "propositions": [
+            "La posture",
+            "L'assiette",
+            "L'aplomb",
+            "La tenue"
+        ],
+        "reponse": "L'assiette",
+        "difficulty": 5,
+        "theme": "Techniques d’équitation",
+        "explanation": "L'assiette est le terme équestre consacré pour désigner la capacité du cavalier à rester maître de son équilibre en toutes circonstances. La posture et la tenue sont des termes plus généraux, et l'aplomb concerne la rectitude du cheval."
+    },
+    {
+        "id": 14,
+        "question": "En dressage, quelle figure consiste à se déplacer latéralement, le corps du cheval restant parallèle au grand côté de la carrière ?",
+        "propositions": [
+            "L'appuyer",
+            "La cession à la jambe",
+            "Le travers",
+            "Le reculer"
+        ],
+        "reponse": "La cession à la jambe",
+        "difficulty": 5,
+        "theme": "Techniques d’équitation",
+        "explanation": "La cession à la jambe est un déplacement latéral où le cheval reste droit. Dans l'appuyer ou le travers, le cheval est incurvé. Le reculer est un mouvement en arrière."
+    },
+    {
+        "id": 15,
+        "question": "Quelle partie du filet, généralement en métal, se place dans la bouche du cheval ?",
+        "propositions": [
+            "La muserolle",
+            "Le mors",
+            "Le frontal",
+            "La têtière"
+        ],
+        "reponse": "Le mors",
+        "difficulty": 5,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le mors agit sur la bouche du cheval. La muserolle passe sur le chanfrein, le frontal sur le front, et la têtière derrière les oreilles."
+    },
+    {
+        "id": 16,
+        "question": "Au galop, pour tourner à droite, sur quel antérieur le cheval doit-il galoper pour être 'à juste' ?",
+        "propositions": [
+            "L'antérieur gauche",
+            "L'antérieur droit",
+            "Peu importe",
+            "Les deux en même temps"
+        ],
+        "reponse": "L'antérieur droit",
+        "difficulty": 6,
+        "theme": "Techniques d’équitation",
+        "explanation": "Pour être 'à juste' ou 'sur le bon pied', le cheval doit galoper sur l'antérieur intérieur au virage. Donc à droite, sur l'antérieur droit."
+    },
+    {
+        "id": 17,
+        "question": "Comment appelle-t-on un obstacle de saut composé de deux plans, large et haut, comme une haie suivie d'une barre ?",
+        "propositions": [
+            "Un vertical",
+            "Une ligne",
+            "Un oxer",
+            "Une spa"
+        ],
+        "reponse": "Un oxer",
+        "difficulty": 6,
+        "theme": "Techniques d’équitation",
+        "explanation": "Un oxer est un obstacle large. Un vertical n'a qu'un seul plan. Une ligne est un enchaînement de plusieurs obstacles. Une spa est un type d'obstacle de cross."
+    },
+    {
+        "id": 18,
+        "question": "Quelle discipline olympique, aussi appelée 'triathlon équestre', combine une épreuve de dressage, de cross et de saut d'obstacles ?",
+        "propositions": [
+            "Le TREC",
+            "Le concours complet d'équitation",
+            "Le derby",
+            "La voltige"
+        ],
+        "reponse": "Le concours complet d'équitation",
+        "difficulty": 6,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le Concours Complet d'Équitation (CCE) est le triathlon équestre. Le TREC est une discipline de randonnée, le derby un type de parcours, et la voltige de la gymnastique à cheval."
+    },
+    {
+        "id": 19,
+        "question": "Comment appelle-t-on le mouvement de dressage où le cheval exécute un trot sur place, très rassemblé et cadencé ?",
+        "propositions": [
+            "Le passage",
+            "La levade",
+            "Le piaffer",
+            "La pirouette"
+        ],
+        "reponse": "Le piaffer",
+        "difficulty": 7,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le piaffer est un trot sur place. Le passage est un trot très ralenti et majestueux avec une grande suspension. La levade est un air relevé où le cheval se tient sur ses postérieurs. La pirouette est une rotation."
+    },
+    {
+        "id": 20,
+        "question": "Quelle figure de 'haute école' consiste en un saut sur place où le cheval rue avec ses postérieurs au point le plus haut ?",
+        "propositions": [
+            "La courbette",
+            "La croupade",
+            "La cabriole",
+            "La levade"
+        ],
+        "reponse": "La cabriole",
+        "difficulty": 7,
+        "theme": "Techniques d’équitation",
+        "explanation": "La cabriole est un saut où le cheval détache une ruade au sommet de sa trajectoire. La courbette est un saut sur les postérieurs, la croupade un saut sans ruer, et la levade est un équilibre sur les postérieurs."
+    },
+    {
+        "id": 21,
+        "question": "Comment nomme-t-on le filet qui utilise deux mors (un mors de filet et un mors de bride) pour plus de finesse ?",
+        "propositions": [
+            "Le hackamore",
+            "Le Pelham",
+            "La bride complète",
+            "Le mors tandem"
+        ],
+        "reponse": "La bride complète",
+        "difficulty": 7,
+        "theme": "Techniques d’équitation",
+        "explanation": "La bride complète utilise deux mors pour des actions dissociées et fines. Le hackamore n'a pas de mors. Le Pelham est un mors unique qui combine les effets de la bride. Le mors tandem est un type de mors à plusieurs anneaux."
+    },
+    {
+        "id": 22,
+        "question": "Quel air de dressage est un trot diagonalisé et majestueux, avec un temps de suspension très marqué, donnant l'impression que le cheval danse ?",
+        "propositions": [
+            "Le piaffer",
+            "Le passage",
+            "Le pas espagnol",
+            "L'appuyer"
+        ],
+        "reponse": "Le passage",
+        "difficulty": 8,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le passage est ce trot 'dansant' très spectaculaire. Le piaffer est un trot sur place. Le pas espagnol est un pas où le cheval lève haut les antérieurs. L'appuyer est un déplacement latéral."
+    },
+    {
+        "id": 23,
+        "question": "En dressage, comment appelle-t-on le fait de changer de pied au galop en une seule foulée, sans repasser par le trot ou le pas ?",
+        "propositions": [
+            "Le changement de pied simple",
+            "Le changement de pied en l'air",
+            "La transition galop-galop",
+            "Le contre-changement"
+        ],
+        "reponse": "Le changement de pied en l'air",
+        "difficulty": 8,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le changement de pied en l'air s'effectue pendant le temps de suspension du galop. Le changement de pied 'simple' impose un retour au pas pendant quelques foulées."
+    },
+    {
+        "id": 24,
+        "question": "Quelle figure de manège voit le cheval dessiner des boucles successives de part et d'autre de la ligne du milieu ?",
+        "propositions": [
+            "Le huit de chiffre",
+            "La serpentine",
+            "L'ondulation",
+            "Le zigzag"
+        ],
+        "reponse": "La serpentine",
+        "difficulty": 8,
+        "theme": "Techniques d’équitation",
+        "explanation": "La serpentine est composée de demi-cercles successifs. Le huit de chiffre est composé de deux voltes jointes. Le zigzag est une ligne brisée, souvent exécutée en appuyer."
+    },
+    {
+        "id": 25,
+        "question": "Quelle figure de haute école, emblématique du Cadre Noir de Saumur, voit le cheval se tenir en équilibre sur ses postérieurs puis sauter en avant ?",
+        "propositions": [
+            "La cabriole",
+            "La levade",
+            "La courbette",
+            "Le pesade"
+        ],
+        "reponse": "La courbette",
+        "difficulty": 9,
+        "theme": "Techniques d’équitation",
+        "explanation": "La courbette est une succession de sauts sur les postérieurs. La levade et le pesade sont des équilibres sur les postérieurs sans déplacement. La cabriole est un saut avec une ruade."
+    },
+    {
+        "id": 26,
+        "question": "En équitation western, quelle est la discipline de dressage qui enchaîne des figures imposées comme le 'sliding stop' (arrêt glissé) ou le 'spin' (pirouette rapide) ?",
+        "propositions": [
+            "Le barrel racing",
+            "Le reining",
+            "Le cutting",
+            "Le trail"
+        ],
+        "reponse": "Le reining",
+        "difficulty": 9,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le reining est l'équivalent du dressage classique en western. Le barrel racing est une course de vitesse autour de tonneaux. Le cutting consiste à séparer un veau du troupeau. Le trail est un parcours d'obstacles."
+    },
+    {
+        "id": 27,
+        "question": "Quel maître écuyer français du XVIIIe siècle, auteur de 'L'École de Cavalerie', est considéré comme le père de l'équitation classique moderne ?",
+        "propositions": [
+            "Antoine de Pluvinel",
+            "Salomon de la Broue",
+            "Le Comte d'Aure",
+            "François de la Guérinière"
+        ],
+        "reponse": "François de la Guérinière",
+        "difficulty": 9,
+        "theme": "Techniques d’équitation",
+        "explanation": "François de la Guérinière a synthétisé les connaissances de ses prédécesseurs (comme Pluvinel et de la Broue) et a théorisé des principes encore enseignés aujourd'hui, comme l'épaule en dedans."
+    },
+    {
+        "id": 28,
+        "question": "Quel air de haute école, aujourd'hui très rare, est un galop à deux temps exécuté sur place ou avec une légère progression ?",
+        "propositions": [
+            "Le terre-à-terre",
+            "Le mézair",
+            "La galopade",
+            "Le redop"
+        ],
+        "reponse": "Le terre-à-terre",
+        "difficulty": 10,
+        "theme": "Techniques d’équitation",
+        "explanation": "Le terre-à-terre est un air d'école historique, très exigeant. Le mézair est un air intermédiaire entre la levade et la courbette. La galopade est un galop rapide, et le redop une figure de manège."
+    },
+    {
+        "id": 29,
+        "question": "Quel terme technique désigne l'action du cavalier de céder avec ses mains pour récompenser le cheval ou l'inciter à étendre son encolure ?",
+        "propositions": [
+            "La descente de mains",
+            "Le contact léger",
+            "L'abandon de rênes",
+            "La main basse"
+        ],
+        "reponse": "La descente de mains",
+        "difficulty": 10,
+        "theme": "Techniques d’équitation",
+        "explanation": "La 'descente de mains et de jambes' est un principe fondamental de l'équitation de tradition française qui consiste à céder dès que le cheval répond correctement. C'est la récompense ultime."
+    },
+    {
+        "id": 30,
+        "question": "Quelle est la figure de dressage la plus difficile, consistant en une pirouette complète (360°) sur les hanches exécutée au galop rassemblé ?",
+        "propositions": [
+            "La pirouette au pas",
+            "La pirouette au trot",
+            "La pirouette au galop",
+            "Le spin"
+        ],
+        "reponse": "La pirouette au galop",
+        "difficulty": 10,
+        "theme": "Techniques d’équitation",
+        "explanation": "La pirouette au galop demande un niveau de rassembler et d'équilibre extrêmes. La pirouette au pas est plus simple. La pirouette au trot n'existe pas en tant que figure de dressage. Le spin est son équivalent en équitation western."
+    },
+    {
+        "id": 31,
+        "question": "Quelle figure de manège classique consiste à traverser la carrière dans sa largeur ou sa longueur pour changer de main ?",
+        "propositions": [
+            "La volte",
+            "Le doubler",
+            "La diagonale",
+            "La serpentine"
+        ],
+        "reponse": "La diagonale",
+        "difficulty": 4,
+        "theme": "Figures à cheval",
+        "explanation": "La diagonale traverse le manège d'un coin à l'autre. La volte est un cercle. Le doubler quitte la piste et la rejoint plus loin sur la même main. La serpentine enchaîne des boucles."
+    },
+    {
+        "id": 32,
+        "question": "Comment appelle-t-on la figure où le cavalier quitte la piste perpendiculairement pour la rejoindre plus loin sur le même côté ?",
+        "propositions": [
+            "La volte",
+            "Le doubler",
+            "Le demi-cercle",
+            "La contre-marche"
+        ],
+        "reponse": "Le doubler",
+        "difficulty": 4,
+        "theme": "Figures à cheval",
+        "explanation": "Le doubler consiste à 'doubler' la piste à l'intérieur de la carrière. Il peut se faire dans la longueur ou la largeur. Les autres figures impliquent des courbes ou des changements de direction."
+    },
+    {
+        "id": 33,
+        "question": "Quelle figure, considérée comme 'l'aspirine de l'équitation' pour ses bienfaits, demande au cheval de se déplacer latéralement en étant incurvé autour de la jambe intérieure ?",
+        "propositions": [
+            "L'appuyer",
+            "La cession à la jambe",
+            "L'épaule en dedans",
+            "Le travers"
+        ],
+        "reponse": "L'épaule en dedans",
+        "difficulty": 5,
+        "theme": "Figures à cheval",
+        "explanation": "L'épaule en dedans est un exercice d'assouplissement fondamental où le cheval se déplace de côté, légèrement incurvé. La cession à la jambe se fait sans incurvation, et l'appuyer avec une incurvation dans le sens du mouvement."
+    },
+    {
+        "id": 34,
+        "question": "Comment nomme-t-on le fait de galoper volontairement sur le 'mauvais' pied dans un virage, par exemple à main droite sur le pied gauche ?",
+        "propositions": [
+            "Le galop à faux",
+            "Le galop désuni",
+            "Le contre-galop",
+            "Le galop renversé"
+        ],
+        "reponse": "Le contre-galop",
+        "difficulty": 5,
+        "theme": "Figures à cheval",
+        "explanation": "Le contre-galop est une figure de dressage qui demande de l'équilibre. Le galop à faux est un synonyme, mais le terme technique est 'contre-galop'. Le galop désuni est une allure défectueuse où antérieurs et postérieurs ne sont pas coordonnés."
+    },
+    {
+        "id": 35,
+        "question": "Quelle figure est un déplacement latéral où le cheval est incurvé dans la direction où il va, sa tête précédant légèrement le mouvement ?",
+        "propositions": [
+            "La cession à la jambe",
+            "L'épaule en dedans",
+            "L'appuyer",
+            "Le pas de côté"
+        ],
+        "reponse": "L'appuyer",
+        "difficulty": 6,
+        "theme": "Figures à cheval",
+        "explanation": "L'appuyer est un mouvement diagonal où le cheval est incurvé dans la direction du déplacement. La cession à la jambe est un déplacement latéral sans incurvation. L'épaule en dedans incurve le cheval à l'inverse du mouvement."
+    },
+    {
+        "id": 36,
+        "question": "Comment s'appelle le mouvement latéral où la croupe du cheval décrit un cercle plus grand que celui des épaules, la tête étant orientée vers le mur ?",
+        "propositions": [
+            "Le renvers",
+            "Le travers",
+            "La pirouette",
+            "L'épaule en dedans"
+        ],
+        "reponse": "Le travers",
+        "difficulty": 6,
+        "theme": "Figures à cheval",
+        "explanation": "Au travers (ou tête-au-mur), le cheval regarde dans la direction où il va, mais son corps est orienté différemment. Le renvers est l'inverse (croupe-au-mur)."
+    },
+    {
+        "id": 37,
+        "question": "Quelle figure de Haute École voit le cheval se tenir en équilibre sur ses postérieurs, très rassemblé, formant un angle d'environ 35-45 degrés avec le sol ?",
+        "propositions": [
+            "La courbette",
+            "La levade",
+            "Le cabrer",
+            "La cabriole"
+        ],
+        "reponse": "La levade",
+        "difficulty": 7,
+        "theme": "Figures à cheval",
+        "explanation": "La levade est un équilibre contrôlé sur les postérieurs. La courbette est un saut depuis cette position. Le cabrer est une défense, non contrôlée. La cabriole est un saut avec ruade."
+    },
+    {
+        "id": 38,
+        "question": "En équitation western, dans la discipline du reining, comment nomme-t-on la pirouette ultra-rapide sur les hanches ?",
+        "propositions": [
+            "Le rollback",
+            "Le sliding stop",
+            "Le spin",
+            "Le turn-over"
+        ],
+        "reponse": "Le spin",
+        "difficulty": 7,
+        "theme": "Figures à cheval",
+        "explanation": "Le spin est une succession de pirouettes très rapides. Le sliding stop est un arrêt glissé et le rollback un demi-tour sur les hanches après un arrêt."
+    },
+    {
+        "id": 39,
+        "question": "Comment nomme-t-on une série de changements de pied au galop exécutés à intervalles réguliers, par exemple toutes les foulées ?",
+        "propositions": [
+            "Le zigzag",
+            "Les changements de pied au temps",
+            "La ligne brisée",
+            "La guirlande"
+        ],
+        "reponse": "Les changements de pied au temps",
+        "difficulty": 8,
+        "theme": "Figures à cheval",
+        "explanation": "On parle de changements de pied aux quatre, trois, deux temps ou au temps (à chaque foulée). Le zigzag est une figure où ces changements de pied peuvent être demandés."
+    },
+    {
+        "id": 40,
+        "question": "Quelle figure de dressage de haut niveau combine des appuyers de part et d'autre de la ligne centrale, avec un changement de pied à chaque changement de direction ?",
+        "propositions": [
+            "La serpentine avec changements",
+            "Le contre-changement de main",
+            "L'appuyer en zigzag",
+            "La ligne brisée en appuyer"
+        ],
+        "reponse": "L'appuyer en zigzag",
+        "difficulty": 8,
+        "theme": "Figures à cheval",
+        "explanation": "Cette figure, aussi appelée simplement 'zigzag', est une des plus complexes car elle exige une grande coordination et une parfaite maîtrise du changement de pied."
+    },
+    {
+        "id": 41,
+        "question": "Quel est le nom de la figure la plus exigeante, qui est une rotation de 360 degrés sur les hanches, exécutée au galop sur place ?",
+        "propositions": [
+            "La pirouette au pas",
+            "La pirouette renversée",
+            "La pirouette au galop",
+            "Le tourbillon"
+        ],
+        "reponse": "La pirouette au galop",
+        "difficulty": 9,
+        "theme": "Figures à cheval",
+        "explanation": "La pirouette au galop est l'aboutissement du rassembler. La pirouette au pas est plus simple. La pirouette renversée est une pirouette où les épaules tournent autour des hanches (et non l'inverse)."
+    },
+    {
+        "id": 42,
+        "question": "Parmi les 'airs relevés', quelle figure est un saut où le cheval replie ses postérieurs sous lui en donnant l'impression qu'il va ruer, mais sans le faire ?",
+        "propositions": [
+            "La cabriole",
+            "La courbette",
+            "La croupade",
+            "La balotade"
+        ],
+        "reponse": "La balotade",
+        "difficulty": 9,
+        "theme": "Figures à cheval",
+        "explanation": "La balotade est ce saut spécifique où les fers des postérieurs sont visibles, mais sans que le cheval ne rue. S'il rue, c'est une cabriole. S'il ne montre pas ses fers, c'est une croupade."
+    },
+    {
+        "id": 43,
+        "question": "Quel saut d'école est similaire à la balotade, mais cette fois le cheval lance une ruade énergique avec les deux postérieurs, fers vers le haut ?",
+        "propositions": [
+            "La cabriole",
+            "La courbette",
+            "La croupade",
+            "La levade"
+        ],
+        "reponse": "La cabriole",
+        "difficulty": 9,
+        "theme": "Figures à cheval",
+        "explanation": "La cabriole est le plus spectaculaire des sauts d'école. La courbette est un saut vers l'avant sur les postérieurs, la croupade un saut sans ruade et la levade un équilibre statique."
+    },
+    {
+        "id": 44,
+        "question": "En Haute École, comment s'appelle le saut où le cheval se dresse sur ses postérieurs puis exécute plusieurs bonds en avant sans que ses antérieurs ne touchent le sol ?",
+        "propositions": [
+            "La levade bondissante",
+            "Le mézair",
+            "La courbette",
+            "Le terre-à-terre"
+        ],
+        "reponse": "La courbette",
+        "difficulty": 10,
+        "theme": "Figures à cheval",
+        "explanation": "La courbette est une série de sauts sur les postérieurs. Le mézair est un air intermédiaire, et le terre-à-terre est un galop sur place à deux temps."
+    },
+    {
+        "id": 45,
+        "question": "Quel saut d'école voit le cheval sauter verticalement en ramenant ses quatre membres sous son ventre, donnant l'impression d'être un carré en l'air ?",
+        "propositions": [
+            "La cabriole",
+            "Le pesade",
+            "La croupade",
+            "Le piaffer sauté"
+        ],
+        "reponse": "La croupade",
+        "difficulty": 10,
+        "theme": "Figures à cheval",
+        "explanation": "La croupade est ce saut très groupé, sans ruade. Le pesade est un équivalent de la levade, mais moins accentué. La cabriole inclut une ruade."
+    },
+    {
+        "id": 46,
+        "question": "Comment s'appelle le fidèle cheval noir du justicier masqué Zorro ?",
+        "propositions": [
+            "Tornado",
+            "Bucéphale",
+            "Rossinante",
+            "Silver"
+        ],
+        "reponse": "Tornado",
+        "difficulty": 2,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Tornado est le cheval noir de Zorro. Bucéphale était celui d'Alexandre le Grand, Rossinante celui de Don Quichotte, et Silver celui du Lone Ranger."
+    },
+    {
+        "id": 47,
+        "question": "Dans la mythologie grecque, quelle créature est un cheval blanc ailé, né du sang de Méduse ?",
+        "propositions": [
+            "Le Centaure",
+            "Le Minotaure",
+            "Pégase",
+            "Le Griffon"
+        ],
+        "reponse": "Pégase",
+        "difficulty": 2,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Pégase est le cheval ailé divin. Le Centaure est mi-homme mi-cheval, le Minotaure mi-homme mi-taureau, et le Griffon mi-aigle mi-lion."
+    },
+    {
+        "id": 48,
+        "question": "Quel col des Alpes Napoléon Bonaparte a-t-il franchi en 1800, un événement immortalisé par le célèbre tableau de David le montrant sur un cheval cabré ?",
+        "propositions": [
+            "Le col de l'Izoard",
+            "Le col du Grand-Saint-Bernard",
+            "Le col du Galibier",
+            "Le Mont-Cenis"
+        ],
+        "reponse": "Le col du Grand-Saint-Bernard",
+        "difficulty": 3,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "L'exploit de Napoléon et de son armée de réserve eut lieu au col du Grand-Saint-Bernard, entre la Suisse et l'Italie. Le tableau de David a grandement magnifié l'événement (Napoléon a en réalité franchi le col sur une mule)."
+    },
+    {
+        "id": 49,
+        "question": "Quelle était le nom de la monture famélique mais courageuse de Don Quichotte ?",
+        "propositions": [
+            "Babieca",
+            "Rossinante",
+            "Jolly Jumper",
+            "Incitatus"
+        ],
+        "reponse": "Rossinante",
+        "difficulty": 3,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Rossinante est le cheval de Don Quichotte. Babieca était le cheval du Cid, Jolly Jumper celui de Lucky Luke, et Incitatus celui de l'empereur Caligula."
+    },
+    {
+        "id": 50,
+        "question": "De quelle race ou origine était Bucéphale, le célèbre et ombrageux cheval qu'Alexandre le Grand fut le seul à pouvoir dompter ?",
+        "propositions": [
+            "Pur-sang arabe",
+            "Frison",
+            "Thessalien",
+            "Perse"
+        ],
+        "reponse": "Thessalien",
+        "difficulty": 4,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Bucéphale provenait de la région de Thessalie en Grèce, réputée pour ses élevages de chevaux. Ce n'était ni un Pur-sang arabe (race développée bien plus tard), ni un Frison (cheval hollandais), ni un cheval Perse."
+    },
+    {
+        "id": 51,
+        "question": "Selon la légende, quelle noble dame du XIe siècle a traversé Coventry à cheval, seulement vêtue de sa chevelure, pour convaincre son mari de baisser les impôts ?",
+        "propositions": [
+            "Lady Marian",
+            "Lady Godiva",
+            "La reine Boadicée",
+            "Aliénor d'Aquitaine"
+        ],
+        "reponse": "Lady Godiva",
+        "difficulty": 4,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "La légende de Lady Godiva est attachée à la ville de Coventry en Angleterre. Lady Marian est la compagne de Robin des Bois, Boadicée une reine celte, et Aliénor d'Aquitaine une reine de France puis d'Angleterre."
+    },
+    {
+        "id": 52,
+        "question": "Quel stratagème impliquant une immense structure en bois en forme de cheval a permis aux Grecs de vaincre les Troyens ?",
+        "propositions": [
+            "Le Bélier de Troie",
+            "Le Sacrifice de Troie",
+            "Le Cheval de Troie",
+            "Le Complot d'Ulysse"
+        ],
+        "reponse": "Le Cheval de Troie",
+        "difficulty": 5,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Le Cheval de Troie est la ruse imaginée par Ulysse pour faire entrer des soldats grecs dans la cité assiégée. Les autres propositions sont des inventions."
+    },
+    {
+        "id": 53,
+        "question": "Dans le livre de l'Apocalypse, combien de cavaliers annoncent la fin des temps ?",
+        "propositions": [
+            "Deux",
+            "Quatre",
+            "Sept",
+            "Douze"
+        ],
+        "reponse": "Quatre",
+        "difficulty": 5,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Les Quatre Cavaliers de l'Apocalypse représentent la Conquête (cheval blanc), la Guerre (cheval rouge), la Famine (cheval noir) et la Mort (cheval pâle)."
+    },
+    {
+        "id": 54,
+        "question": "Quel empereur romain aurait, selon Suétone, tellement aimé son cheval Incitatus qu'il aurait envisagé de le nommer consul ?",
+        "propositions": [
+            "Néron",
+            "Auguste",
+            "Caligula",
+            "Claude"
+        ],
+        "reponse": "Caligula",
+        "difficulty": 6,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Cette anecdote, rapportée par l'historien Suétone, visait à illustrer la folie et la tyrannie de l'empereur Caligula."
+    },
+    {
+        "id": 55,
+        "question": "Lors de quel événement historique majeur Jeanne d'Arc est-elle représentée entrant triomphalement à cheval dans la ville ?",
+        "propositions": [
+            "La bataille de Castillon",
+            "Son procès à Rouen",
+            "La libération d'Orléans",
+            "Le sacre de Charles VII à Reims"
+        ],
+        "reponse": "La libération d'Orléans",
+        "difficulty": 6,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "L'entrée de Jeanne d'Arc à Orléans le 8 mai 1429 marque la levée du siège de la ville par les Anglais et un tournant dans la Guerre de Cent Ans."
+    },
+    {
+        "id": 56,
+        "question": "Devant quel général romain le chef gaulois Vercingétorix a-t-il jeté ses armes à ses pieds, après une parade à cheval, lors de la reddition d'Alésia ?",
+        "propositions": [
+            "Pompée",
+            "Marc Antoine",
+            "Jules César",
+            "Crassus"
+        ],
+        "reponse": "Jules César",
+        "difficulty": 6,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "La reddition de Vercingétorix à Jules César en 52 av. J.-C. marque la fin de la Guerre des Gaules. Pompée et Crassus formaient avec César le premier triumvirat."
+    },
+    {
+        "id": 57,
+        "question": "Dans la mythologie nordique, comment s'appelle la fantastique monture à huit jambes du dieu Odin ?",
+        "propositions": [
+            "Fenrir",
+            "Jörmungand",
+            "Sleipnir",
+            "Yggdrasil"
+        ],
+        "reponse": "Sleipnir",
+        "difficulty": 7,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Sleipnir est le cheval à huit jambes d'Odin, capable de se déplacer sur terre, sur mer et dans les airs. Fenrir est un loup gigantesque, Jörmungand le serpent de mer, et Yggdrasil est l'Arbre-Monde."
+    },
+    {
+        "id": 58,
+        "question": "Quel héros de l'indépendance américaine est célèbre pour sa 'chevauchée de minuit' (Midnight Ride) afin d'alerter de l'arrivée des troupes britanniques ?",
+        "propositions": [
+            "George Washington",
+            "Thomas Jefferson",
+            "Paul Revere",
+            "Benjamin Franklin"
+        ],
+        "reponse": "Paul Revere",
+        "difficulty": 7,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "La chevauchée de Paul Revere en 1775 pour prévenir les milices de l'arrivée des Anglais est un épisode célèbre de la Révolution américaine, prélude aux batailles de Lexington et Concord."
+    },
+    {
+        "id": 59,
+        "question": "Dans la nouvelle de Washington Irving, 'La Légende de Sleepy Hollow', par quel spectre à cheval le personnage principal est-il pourchassé ?",
+        "propositions": [
+            "Un centaure fantôme",
+            "Zorro",
+            "Le Cavalier sans tête",
+            "Un Cavalier de l'Apocalypse"
+        ],
+        "reponse": "Le Cavalier sans tête",
+        "difficulty": 7,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Le Cavalier sans tête est un soldat hessois décapité par un boulet de canon durant la guerre d'Indépendance, qui hanterait la région de Sleepy Hollow."
+    },
+    {
+        "id": 60,
+        "question": "Comment s'appelait le cheval de guerre du héros national espagnol Rodrigo Díaz de Vivar, plus connu sous le nom de 'El Cid' ?",
+        "propositions": [
+            "Rossinante",
+            "Incitatus",
+            "Babieca",
+            "Marengo"
+        ],
+        "reponse": "Babieca",
+        "difficulty": 8,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Babieca est le légendaire destrier blanc du Cid. Rossinante était celui de Don Quichotte, Incitatus celui de Caligula, et Marengo celui de Napoléon."
+    },
+    {
+        "id": 61,
+        "question": "De quel chef des Huns, surnommé le 'Fléau de Dieu', disait-on que l'herbe ne repoussait jamais là où son cheval était passé ?",
+        "propositions": [
+            "Gengis Khan",
+            "Tamerlan",
+            "Odoacre",
+            "Attila"
+        ],
+        "reponse": "Attila",
+        "difficulty": 8,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Cette expression est associée à Attila, chef des Huns au Ve siècle, dont les raids dévastateurs ont marqué l'Europe. Gengis Khan et Tamerlan étaient des conquérants mongols plus tardifs."
+    },
+    {
+        "id": 62,
+        "question": "Quel héros de la mythologie grecque a réussi à dompter le cheval ailé Pégase pour combattre la Chimère ?",
+        "propositions": [
+            "Héraclès",
+            "Persée",
+            "Thésée",
+            "Bellérophon"
+        ],
+        "reponse": "Bellérophon",
+        "difficulty": 8,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Avec l'aide d'Athéna, Bellérophon a réussi à maîtriser Pégase. Héraclès a accompli les Douze Travaux, Persée a vaincu Méduse, et Thésée a tué le Minotaure."
+    },
+    {
+        "id": 63,
+        "question": "Quel était le nom du petit cheval gris arabe le plus célèbre de Napoléon Ier, qui le porta notamment à la bataille d'Austerlitz ?",
+        "propositions": [
+            "Vizir",
+            "Jappeloup",
+            "Marengo",
+            "Bucéphale"
+        ],
+        "reponse": "Marengo",
+        "difficulty": 9,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Marengo était le cheval de bataille de Napoléon, nommé après la bataille de Marengo. Vizir était un autre de ses chevaux, Jappeloup un champion de CSO, et Bucéphale le cheval d'Alexandre le Grand."
+    },
+    {
+        "id": 64,
+        "question": "Pendant la guerre de Crimée, quel assaut de cavalerie britannique, désastreux mais héroïque, a été immortalisé par un poème de Lord Tennyson ?",
+        "propositions": [
+            "La Charge des Hussards",
+            "La Charge de la Brigade légère",
+            "La Charge des dragons",
+            "La Bataille de la cavalerie"
+        ],
+        "reponse": "La Charge de la Brigade légère",
+        "difficulty": 9,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "La Charge de la Brigade légère à la bataille de Balaklava (1854) est un exemple célèbre d'un ordre militaire mal compris menant à une charge suicidaire mais courageuse."
+    },
+    {
+        "id": 65,
+        "question": "Dans la mythologie nordique, quelles divinités guerrières mineures chevauchaient dans les cieux pour choisir les guerriers les plus braves tombés au combat ?",
+        "propositions": [
+            "Les Nornes",
+            "Les Grées",
+            "Les Valkyries",
+            "Les Furies"
+        ],
+        "reponse": "Les Valkyries",
+        "difficulty": 10,
+        "theme": "Histoire, mythes et légendes",
+        "explanation": "Les Valkyries servaient Odin et emmenaient les âmes des héros au Valhalla. Les Nornes tissent le destin. Les Grées (mythologie grecque) sont trois vieilles sœurs. Les Furies (mythologie romaine) sont des divinités vengeresses."
+    },
+    {
+        "id": 66,
+        "question": "Quel célèbre monument parisien, situé près du Louvre, est surmonté d'un quadrige, un char tiré par quatre chevaux de front ?",
+        "propositions": [
+            "L'Arc de Triomphe de l'Étoile",
+            "La Colonne de Juillet",
+            "L'Arc de Triomphe du Carrousel",
+            "Le Panthéon"
+        ],
+        "reponse": "L'Arc de Triomphe du Carrousel",
+        "difficulty": 3,
+        "theme": "Monuments à chevaux",
+        "explanation": "L'Arc de Triomphe du Carrousel est celui qui se trouve dans le jardin des Tuileries, face au Louvre. L'Arc de Triomphe de l'Étoile, bien plus grand, est en haut des Champs-Élysées."
+    },
+    {
+        "id": 67,
+        "question": "Quelle est la seule statue équestre en bronze de l'Antiquité romaine qui nous soit parvenue, représentant l'empereur philosophe Marc Aurèle ?",
+        "propositions": [
+            "La statue de Constantin",
+            "La statue de Trajan",
+            "La statue de Marc Aurèle",
+            "La statue d'Auguste"
+        ],
+        "reponse": "La statue de Marc Aurèle",
+        "difficulty": 4,
+        "theme": "Monuments à chevaux",
+        "explanation": "Cette statue a survécu car elle fut longtemps prise pour une représentation de l'empereur Constantin, premier empereur chrétien, ce qui l'a protégée de la destruction. Elle se trouve aujourd'hui sur la Place du Capitole à Rome."
+    },
+    {
+        "id": 68,
+        "question": "Quel 'Roi-Soleil' est immortalisé sur la majestueuse statue équestre qui accueille les visiteurs dans la cour d'honneur du château de Versailles ?",
+        "propositions": [
+            "Louis XIII",
+            "Henri IV",
+            "Louis XIV",
+            "Louis XVI"
+        ],
+        "reponse": "Louis XIV",
+        "difficulty": 4,
+        "theme": "Monuments à chevaux",
+        "explanation": "La statue équestre de Louis XIV trône au centre de la Place d'Armes, devant la grille d'honneur. C'est lui qui a fait de Versailles le symbole de son pouvoir."
+    },
+    {
+        "id": 69,
+        "question": "Sur la Place des Pyramides à Paris, quelle héroïne de l'histoire de France brandit son étendard sur une célèbre statue équestre dorée ?",
+        "propositions": [
+            "Aliénor d'Aquitaine",
+            "Catherine de Médicis",
+            "Jeanne d'Arc",
+            "Anne de Bretagne"
+        ],
+        "reponse": "Jeanne d'Arc",
+        "difficulty": 5,
+        "theme": "Monuments à chevaux",
+        "explanation": "La statue de Jeanne d'Arc par Emmanuel Frémiet est un monument emblématique de Paris, situé non loin du lieu où elle fut blessée en tentant de reprendre la ville."
+    },
+    {
+        "id": 70,
+        "question": "Au sommet de quel monument emblématique de Berlin, symbole de la ville, peut-on admirer un quadrige mené par la déesse de la Victoire ?",
+        "propositions": [
+            "Le Palais du Reichstag",
+            "La Colonne de la Victoire",
+            "La Porte de Brandebourg",
+            "La Tour de télévision"
+        ],
+        "reponse": "La Porte de Brandebourg",
+        "difficulty": 5,
+        "theme": "Monuments à chevaux",
+        "explanation": "La Porte de Brandebourg est surmontée de ce célèbre quadrige qui fut même emporté à Paris par Napoléon avant d'être restitué à Berlin."
+    },
+    {
+        "id": 71,
+        "question": "Rapportés de Constantinople lors des croisades, les quatre chevaux de bronze de Saint-Marc ornent la façade de quelle célèbre basilique à Venise ?",
+        "propositions": [
+            "La Basilique Saint-Pierre de Rome",
+            "La Basilique Sainte-Sophie d'Istanbul",
+            "La Basilique Saint-Marc de Venise",
+            "Le Dôme de Milan"
+        ],
+        "reponse": "La Basilique Saint-Marc de Venise",
+        "difficulty": 6,
+        "theme": "Monuments à chevaux",
+        "explanation": "Ces chevaux antiques, butin de la quatrième croisade (1204), sont un des trésors de la Basilique Saint-Marc. Des répliques sont sur la façade, les originaux étant au musée de la basilique."
+    },
+    {
+        "id": 72,
+        "question": "Près du site de Gergovie, la monumentale statue équestre de Vercingétorix, œuvre de Bartholdi, se dresse dans quelle grande ville française ?",
+        "propositions": [
+            "Lyon",
+            "Dijon (Alésia)",
+            "Clermont-Ferrand",
+            "Bourges"
+        ],
+        "reponse": "Clermont-Ferrand",
+        "difficulty": 6,
+        "theme": "Monuments à chevaux",
+        "explanation": "La statue se trouve sur la place de Jaude à Clermont-Ferrand. Bartholdi est également le sculpteur de la Statue de la Liberté. Une autre statue de Vercingétorix se trouve à Alise-Sainte-Reine (Alésia)."
+    },
+    {
+        "id": 73,
+        "question": "Quel tsar de Russie est représenté par la statue du 'Cavalier de bronze' à Saint-Pétersbourg, où sa monture piétine le serpent de la trahison ?",
+        "propositions": [
+            "Ivan le Terrible",
+            "Pierre le Grand",
+            "Nicolas II",
+            "Catherine II"
+        ],
+        "reponse": "Pierre le Grand",
+        "difficulty": 7,
+        "theme": "Monuments à chevaux",
+        "explanation": "Le 'Cavalier de bronze' est une statue de Pierre le Grand, fondateur de Saint-Pétersbourg, commandée par Catherine II pour asseoir sa propre légitimité dans la lignée du grand tsar modernisateur."
+    },
+    {
+        "id": 74,
+        "question": "Quel roi d'Angleterre, célèbre croisé, est immortalisé par une statue équestre devant le Palais de Westminster, siège du Parlement britannique à Londres ?",
+        "propositions": [
+            "Henri VIII",
+            "Alfred le Grand",
+            "Richard Cœur de Lion",
+            "Guillaume le Conquérant"
+        ],
+        "reponse": "Richard Cœur de Lion",
+        "difficulty": 8,
+        "theme": "Monuments à chevaux",
+        "explanation": "La statue de Richard Ier, dit 'Cœur de Lion', le représente l'épée brandie. Elle symbolise le courage et l'histoire de la monarchie anglaise."
+    },
+    {
+        "id": 75,
+        "question": "La plus haute statue équestre du monde, mesurant 40 mètres de haut, représente Gengis Khan. Dans quel pays se trouve-t-elle ?",
+        "propositions": [
+            "Chine",
+            "Kazakhstan",
+            "Mongolie",
+            "Russie"
+        ],
+        "reponse": "Mongolie",
+        "difficulty": 8,
+        "theme": "Monuments à chevaux",
+        "explanation": "Cette statue monumentale en acier inoxydable se trouve à Tsonjin Boldog, en Mongolie, pays dont Gengis Khan est le père fondateur."
+    },
+    {
+        "id": 76,
+        "question": "Sur le parvis de l'Hôtel de Ville de Paris, une statue équestre rend hommage à Étienne Marcel, qui fut prévôt des marchands au XIVe siècle. Quel artiste a sculpté cette œuvre ?",
+        "propositions": [
+            "Auguste Rodin",
+            "Antoine-Louis Barye",
+            "Jean-Baptiste Carpeaux",
+            "Antonin Idrac et Laurent Marqueste"
+        ],
+        "reponse": "Antonin Idrac et Laurent Marqueste",
+        "difficulty": 9,
+        "theme": "Monuments à chevaux",
+        "explanation": "La statue d'Étienne Marcel est moins connue que d'autres œuvres parisiennes. Elle fut réalisée par Idrac puis, à sa mort, achevée par Marqueste."
+    },
+    {
+        "id": 77,
+        "question": "Dans les Black Hills (Dakota du Sud), quel chef Lakota est l'objet d'un mémorial gigantesque, encore inachevé, le représentant à cheval et pointant l'horizon ?",
+        "propositions": [
+            "Geronimo",
+            "Sitting Bull",
+            "Crazy Horse",
+            "Cochise"
+        ],
+        "reponse": "Crazy Horse",
+        "difficulty": 10,
+        "theme": "Monuments à chevaux",
+        "explanation": "Le Crazy Horse Memorial est un projet pharaonique, sculpté dans une montagne, en réponse au Mont Rushmore voisin. Crazy Horse fut un grand chef de guerre sioux, vainqueur de Custer à Little Bighorn."
+    },
+    {
+        "id": 78,
+        "question": "Dans le film d'animation 'Spirit, l'étalon des plaines', de quelle race de cheval sauvage le héros est-il le chef ?",
+        "propositions": [
+            "Le Mustang",
+            "L'Appaloosa",
+            "Le Quarter Horse",
+            "L'Arabe"
+        ],
+        "reponse": "Le Mustang",
+        "difficulty": 2,
+        "theme": "Films et dessins animés",
+        "explanation": "Spirit est un Mustang, symbole des chevaux sauvages de l'Ouest américain. L'Appaloosa et le Quarter Horse sont des races américaines mais typiquement domestiques. L'Arabe est une race du Moyen-Orient."
+    },
+    {
+        "id": 79,
+        "question": "Dans la saga 'Toy Story', comment s'appelle le cheval en jouet qui est la fidèle monture de Woody et Jessie ?",
+        "propositions": [
+            "Tornado",
+            "Pile-Poil",
+            "Jolly Jumper",
+            "Petit Tonnerre"
+        ],
+        "reponse": "Pile-Poil",
+        "difficulty": 2,
+        "theme": "Films et dessins animés",
+        "explanation": "Pile-Poil ('Bullseye' en VO) est le cheval de la bande. Tornado est le cheval de Zorro, Jolly Jumper celui de Lucky Luke et Petit Tonnerre celui de Yakari."
+    },
+    {
+        "id": 80,
+        "question": "Dans le film d'animation Disney 'Raiponce', quel est le nom du cheval de la garde royale, obsédé par la capture de Flynn Rider ?",
+        "propositions": [
+            "Philippe",
+            "Maximus",
+            "Samson",
+            "Khan"
+        ],
+        "reponse": "Maximus",
+        "difficulty": 3,
+        "theme": "Films et dessins animés",
+        "explanation": "Maximus est ce cheval au caractère de chien de chasse. Philippe est le cheval de Belle, Samson celui du Prince Philippe (La Belle au bois dormant), et Khan celui de Mulan."
+    },
+    {
+        "id": 81,
+        "question": "Quel film français de 1953, palme d'or du court-métrage, raconte l'amitié entre un jeune pêcheur et un cheval sauvage en Camargue ?",
+        "propositions": [
+            "L'Étalon noir",
+            "Poly",
+            "Crin-Blanc",
+            "Jappeloup"
+        ],
+        "reponse": "Crin-Blanc",
+        "difficulty": 3,
+        "theme": "Films et dessins animés",
+        "explanation": "'Crin-Blanc' d'Albert Lamorisse est un classique du cinéma. 'Poly' est un poney shetland héros d'un feuilleton. 'L'Étalon noir' se passe sur une île déserte. 'Jappeloup' est un film sur le saut d'obstacles."
+    },
+    {
+        "id": 82,
+        "question": "Dans quel film de 1998 Robert Redford incarne-t-il un 'chuchoteur' capable de guérir les chevaux traumatisés ?",
+        "propositions": [
+            "Hidalgo",
+            "Seabiscuit",
+            "L'Homme qui murmurait à l'oreille des chevaux",
+            "Cheval de guerre"
+        ],
+        "reponse": "L'Homme qui murmurait à l'oreille des chevaux",
+        "difficulty": 4,
+        "theme": "Films et dessins animés",
+        "explanation": "Le titre du film est explicite. 'Hidalgo' et 'Seabiscuit' sont des films sur des chevaux de course. 'Cheval de guerre' se déroule pendant la Première Guerre mondiale."
+    },
+    {
+        "id": 83,
+        "question": "De quelle race est supposé être Khan, le cheval de Mulan, connu pour son intelligence et sa loyauté ?",
+        "propositions": [
+            "Mongol",
+            "De Ferghana",
+            "De Przewalski",
+            "Pur-sang arabe"
+        ],
+        "reponse": "De Ferghana",
+        "difficulty": 4,
+        "theme": "Films et dessins animés",
+        "explanation": "Les chevaux de Ferghana, originaires d'Asie centrale, étaient des montures de guerre réputées et prisées en Chine, souvent appelés 'chevaux célestes'."
+    },
+    {
+        "id": 84,
+        "question": "Dans la trilogie 'Le Seigneur des Anneaux', comment s'appelle le magnifique cheval blanc, seigneur des Mearas, que seul Gandalf peut monter ?",
+        "propositions": [
+            "Brego",
+            "Gripoil",
+            "Hasufel",
+            "Arod"
+        ],
+        "reponse": "Gripoil",
+        "difficulty": 5,
+        "theme": "Films et dessins animés",
+        "explanation": "Gripoil ('Shadowfax' en VO) est le plus grand des chevaux du Rohan. Brego est le cheval d'Aragorn dans les films, Hasufel et Arod sont les montures données à Aragorn, Legolas et Gimli."
+    },
+    {
+        "id": 85,
+        "question": "Quel film français de 2013, avec Guillaume Canet, retrace l'histoire vraie du cavalier Pierre Durand et de son cheval, champion olympique à Séoul ?",
+        "propositions": [
+            "Danse avec lui",
+            "En équilibre",
+            "Jappeloup",
+            "Le Grand National"
+        ],
+        "reponse": "Jappeloup",
+        "difficulty": 5,
+        "theme": "Films et dessins animés",
+        "explanation": "Le film porte le nom du célèbre petit cheval noir. 'Danse avec lui' et 'En équilibre' sont d'autres films français sur le monde du cheval, mais de fiction."
+    },
+    {
+        "id": 86,
+        "question": "Quel film de Steven Spielberg (2011) suit le parcours poignant d'un cheval nommé Joey à travers les champs de bataille de la Première Guerre mondiale ?",
+        "propositions": [
+            "Seabiscuit",
+            "Le Grand National",
+            "Cheval de guerre",
+            "Black Beauty"
+        ],
+        "reponse": "Cheval de guerre",
+        "difficulty": 6,
+        "theme": "Films et dessins animés",
+        "explanation": "Le film 'Cheval de guerre' ('War Horse' en VO) est l'adaptation d'un roman pour enfants. 'Seabiscuit' est un cheval de course, 'Le Grand National' une célèbre course, et 'Black Beauty' un roman classique sur un cheval."
+    },
+    {
+        "id": 87,
+        "question": "Dans 'Le Bossu de Notre-Dame' de Disney, quel est le nom du cheval du capitaine Phoebus, qui s'assoit ou donne la patte sur commande ?",
+        "propositions": [
+            "Goliath",
+            "Hercule",
+            "Achille",
+            "Samson"
+        ],
+        "reponse": "Achille",
+        "difficulty": 6,
+        "theme": "Films et dessins animés",
+        "explanation": "Achille est le cheval de Phoebus, qui réagit à ses ordres comiques. Les autres noms sont des figures de force, mais ne correspondent pas à ce personnage."
+    },
+    {
+        "id": 88,
+        "question": "Quel film de 2003 retrace l'épopée d'un petit cheval de course qui devint un improbable champion et un symbole d'espoir pendant la Grande Dépression américaine ?",
+        "propositions": [
+            "Hidalgo",
+            "Secretariat",
+            "Seabiscuit",
+            "Phar Lap"
+        ],
+        "reponse": "Seabiscuit",
+        "difficulty": 7,
+        "theme": "Films et dessins animés",
+        "explanation": "L'histoire de Seabiscuit est celle de cet 'outsider' qui a redonné espoir à l'Amérique. Secretariat est un autre grand champion, Hidalgo un mustang, et Phar Lap un champion australien."
+    },
+    {
+        "id": 89,
+        "question": "Dans le film 'Hercule' de Disney, de quel dieu Pégase, le cheval ailé à la cervelle d'oiseau, est-il un cadeau ?",
+        "propositions": [
+            "Hadès",
+            "Apollon",
+            "Zeus",
+            "Poséidon"
+        ],
+        "reponse": "Zeus",
+        "difficulty": 7,
+        "theme": "Films et dessins animés",
+        "explanation": "Zeus crée Pégase à partir d'un nuage pour l'offrir à son fils Hercule. Dans la mythologie grecque, Pégase naît du sang de Méduse et Poséidon est le dieu des chevaux."
+    },
+    {
+        "id": 90,
+        "question": "Dans quel film de 2004 Viggo Mortensen participe-t-il à une course d'endurance de 3000 miles dans le désert avec son mustang nommé Hidalgo ?",
+        "propositions": [
+            "Le Dernier Samouraï",
+            "Appaloosa",
+            "Hidalgo",
+            "Danse avec les loups"
+        ],
+        "reponse": "Hidalgo",
+        "difficulty": 7,
+        "theme": "Films et dessins animés",
+        "explanation": "Le film 'Hidalgo' raconte cette course légendaire, l'Océan de Feu. Les autres films sont des westerns ou des films d'aventure, mais ne sont pas centrés sur cette course."
+    },
+    {
+        "id": 91,
+        "question": "De quelle robe (couleur) distinctive est Cisco, le cheval de John Dunbar dans le film 'Danse avec les loups' ?",
+        "propositions": [
+            "Appaloosa",
+            "Pie",
+            "Buckskin (Isabelle)",
+            "Palomino"
+        ],
+        "reponse": "Buckskin (Isabelle)",
+        "difficulty": 8,
+        "theme": "Films et dessins animés",
+        "explanation": "Cisco est un cheval de robe 'Buckskin' (isabelle en français), une robe de couleur sable avec les crins et les membres noirs. C'est un détail pour les connaisseurs."
+    },
+    {
+        "id": 92,
+        "question": "Quel film de 1979, produit par Francis Ford Coppola, raconte l'amitié entre un jeune garçon naufragé sur une île déserte et un majestueux étalon arabe ?",
+        "propositions": [
+            "Crin-Blanc",
+            "L'Étalon noir",
+            "Black Beauty",
+            "Le Retour de l'étalon noir"
+        ],
+        "reponse": "L'Étalon noir",
+        "difficulty": 8,
+        "theme": "Films et dessins animés",
+        "explanation": "'L'Étalon noir' ('The Black Stallion') est célèbre pour ses magnifiques scènes de liberté sur la plage. 'Crin-Blanc' se passe en Camargue. 'Black Beauty' est une autobiographie d'un cheval de fiacre."
+    },
+    {
+        "id": 93,
+        "question": "Dans 'Le Seigneur des Anneaux : Les Deux Tours', comment s'appelle le cheval qui retrouve Aragorn gravement blessé et le transporte jusqu'au Gouffre de Helm ?",
+        "propositions": [
+            "Gripoil",
+            "Hasufel",
+            "Arod",
+            "Brego"
+        ],
+        "reponse": "Brego",
+        "difficulty": 9,
+        "theme": "Films et dessins animés",
+        "explanation": "Cette scène est un ajout des films de Peter Jackson. Brego, un cheval du Rohan, sauve Aragorn. Gripoil est le cheval de Gandalf. Hasufel et Arod sont d'autres chevaux de la Communauté."
+    },
+    {
+        "id": 94,
+        "question": "Dans le film 'Lucky Luke' de 2009 avec Jean Dujardin, quel acteur prête sa voix à Jolly Jumper, le cheval qui parle ?",
+        "propositions": [
+            "Édouard Baer",
+            "Alain Chabat",
+            "Bruno Salomone",
+            "Jamel Debbouze"
+        ],
+        "reponse": "Bruno Salomone",
+        "difficulty": 9,
+        "theme": "Films et dessins animés",
+        "explanation": "Bruno Salomone, connu pour son rôle dans 'Brice de Nice' aux côtés de Jean Dujardin, prête sa voix au flegmatique Jolly Jumper dans cette adaptation."
+    },
+    {
+        "id": 95,
+        "question": "Dans la célèbre course de chars du film 'Ben-Hur' (1959), les quatre chevaux blancs de Judah Ben-Hur portent des noms d'étoiles. Lequel de ces noms n'est pas celui de l'un d'eux ?",
+        "propositions": [
+            "Antarès",
+            "Altaïr",
+            "Aldébaran",
+            "Sirius"
+        ],
+        "reponse": "Sirius",
+        "difficulty": 10,
+        "theme": "Films et dessins animés",
+        "explanation": "Les quatre chevaux se nomment Aldébaran, Antarès, Altaïr et Rigel, tous des noms de grandes étoiles. Sirius, bien qu'étant l'étoile la plus brillante du ciel, ne fait pas partie du quadrige."
+    },
+    {
+        "id": 96,
+        "question": "Quel cheval gris d'origine arabe fut la plus célèbre monture de Napoléon Ier, qui le monta lors des batailles d'Austerlitz et de Waterloo ?",
+        "propositions": [
+            "Vizir",
+            "Bucéphale",
+            "Marengo",
+            "Ali"
+        ],
+        "reponse": "Marengo",
+        "difficulty": 3,
+        "theme": "Chevaux célèbres",
+        "explanation": "Marengo est le plus célèbre des chevaux de Napoléon. Vizir fut un autre de ses chevaux, dont la dépouille est au Musée de l'Armée. Bucéphale était le cheval d'Alexandre le Grand."
+    },
+    {
+        "id": 97,
+        "question": "Surnommé 'Big Red', quel pur-sang américain est considéré comme le plus grand cheval de course de tous les temps, vainqueur de la Triple Couronne en 1973 avec des records inégalés ?",
+        "propositions": [
+            "Seabiscuit",
+            "Man o' War",
+            "Secretariat",
+            "Phar Lap"
+        ],
+        "reponse": "Secretariat",
+        "difficulty": 4,
+        "theme": "Chevaux célèbres",
+        "explanation": "Secretariat est une légende des courses hippiques, célèbre pour sa victoire par 31 longueurs d'avance à Belmont Stakes. Man o' War était un autre grand champion, mais antérieur. Seabiscuit était un héros populaire, et Phar Lap un champion australien."
+    },
+    {
+        "id": 98,
+        "question": "Selon le récit de Plutarque, que signifie le nom de 'Bucéphale', le cheval qu'Alexandre le Grand fut le seul à pouvoir dompter ?",
+        "propositions": [
+            "'Cœur de lion'",
+            "'Tête de bœuf'",
+            "'Pied léger'",
+            "'Esprit fougueux'"
+        ],
+        "reponse": "'Tête de bœuf'",
+        "difficulty": 4,
+        "theme": "Chevaux célèbres",
+        "explanation": "Le nom 'Bucéphale' vient du grec 'Bous' (bœuf) et 'Kephalos' (tête), probablement en référence à une marque en forme de tête de bœuf qu'il portait ou à sa large tête."
+    },
+    {
+        "id": 99,
+        "question": "Quel petit cheval de course au physique peu avantageux devint une icône d'espoir aux États-Unis durant la Grande Dépression ?",
+        "propositions": [
+            "Secretariat",
+            "Phar Lap",
+            "Seabiscuit",
+            "Citation"
+        ],
+        "reponse": "Seabiscuit",
+        "difficulty": 5,
+        "theme": "Chevaux célèbres",
+        "explanation": "Seabiscuit, petit et mal conformé, est devenu un symbole de persévérance en battant les plus grands champions de son époque, captivant une nation en crise."
+    },
+    {
+        "id": 100,
+        "question": "Quel crack trotteur français, surnommé le 'Roi Fainéant' en raison de son apparente nonchalance, a remporté quatre fois le prestigieux Prix d'Amérique ?",
+        "propositions": [
+            "Idéal du Gazeau",
+            "Bellino II",
+            "Ténor de Baune",
+            "Ourasi"
+        ],
+        "reponse": "Ourasi",
+        "difficulty": 5,
+        "theme": "Chevaux célèbres",
+        "explanation": "Ourasi est le seul cheval à avoir remporté quatre fois le Prix d'Amérique (1986, 1987, 1988, 1990). Les autres sont également de grands champions du trot français, mais avec un palmarès différent."
+    },
+    {
+        "id": 101,
+        "question": "Incitatus, le cheval favori de l'empereur Caligula, aurait vécu dans le luxe le plus total avec une écurie en marbre et...",
+        "propositions": [
+            "une toge de sénateur",
+            "un collier en ivoire",
+            "une mangeoire en ivoire",
+            "sa propre légion"
+        ],
+        "reponse": "une mangeoire en ivoire",
+        "difficulty": 6,
+        "theme": "Chevaux célèbres",
+        "explanation": "La tradition rapporte qu'Incitatus avait une écurie de marbre, une mangeoire d'ivoire, des colliers de pierres précieuses et même des esclaves à son service. L'idée de le nommer consul reste la plus célèbre de ces extravagances."
+    },
+    {
+        "id": 102,
+        "question": "Quel était le nom de Copenhagen, le cheval que montait le duc de Wellington lors de sa victoire sur Napoléon à la bataille de Waterloo ?",
+        "propositions": [
+            "Nelson",
+            "Eclipse",
+            "Copenhagen",
+            "The Byerley Turk"
+        ],
+        "reponse": "Copenhagen",
+        "difficulty": 7,
+        "theme": "Chevaux célèbres",
+        "explanation": "Le duc de Wellington est resté en selle sur son cheval Copenhagen pendant près de 17 heures durant la bataille. Eclipse et The Byerley Turk sont des étalons fondateurs du pur-sang."
+    },
+    {
+        "id": 103,
+        "question": "Quel cheval, monture du capitaine Myles Keogh, fut le seul survivant (côté américain) de la 7e de cavalerie après la désastreuse bataille de Little Bighorn ?",
+        "propositions": [
+            "Traveller",
+            "Comanche",
+            "Cisco",
+            "Vic"
+        ],
+        "reponse": "Comanche",
+        "difficulty": 7,
+        "theme": "Chevaux célèbres",
+        "explanation": "Comanche, retrouvé grièvement blessé sur le champ de bataille, fut soigné et vécut ensuite comme une mascotte du régiment, exempté de tout service. Traveller était le cheval du Général Lee."
+    },
+    {
+        "id": 104,
+        "question": "Quel petit cheval noir hargneux, monté par Pierre Durand, a offert à la France une médaille d'or en saut d'obstacles aux Jeux Olympiques de Séoul en 1988 ?",
+        "propositions": [
+            "Milton",
+            "Ourasi",
+            "Galoubet A",
+            "Jappeloup"
+        ],
+        "reponse": "Jappeloup",
+        "difficulty": 8,
+        "theme": "Chevaux célèbres",
+        "explanation": "Jappeloup, malgré sa petite taille et ses origines modestes pour la discipline, a formé un couple légendaire avec Pierre Durand. Milton était son grand rival britannique, Ourasi un trotteur, et Galoubet A un célèbre étalon de CSO."
+    },
+    {
+        "id": 105,
+        "question": "Quel cheval gris de race American Saddlebred était la monture la plus célèbre du général confédéré Robert E. Lee durant la guerre de Sécession ?",
+        "propositions": [
+            "Comanche",
+            "Traveller",
+            "Cincinnati",
+            "Lexington"
+        ],
+        "reponse": "Traveller",
+        "difficulty": 8,
+        "theme": "Chevaux célèbres",
+        "explanation": "Traveller a accompagné le général Lee durant presque toute la guerre et était connu de toute l'armée confédérée. Cincinnati était la monture du général de l'Union, Ulysses S. Grant."
+    },
+    {
+        "id": 106,
+        "question": "Quel est le nom de l'autre cheval de Napoléon Ier dont la dépouille naturalisée, reconnaissable à sa robe blanche et ses trois marques de feu, est exposée au Musée de l'Armée à Paris ?",
+        "propositions": [
+            "Marengo",
+            "Le Vizir",
+            "Intendant",
+            "Roitelet"
+        ],
+        "reponse": "Le Vizir",
+        "difficulty": 9,
+        "theme": "Chevaux célèbres",
+        "explanation": "Le Vizir, un étalon arabe gris, fut offert à Napoléon par le sultan de l'Empire ottoman. Son corps naturalisé est visible à Paris, tandis que le squelette de Marengo est à Londres."
+    },
+    {
+        "id": 107,
+        "question": "Monté par le britannique John Whitaker, quel cheval de saut d'obstacles gris, borgne de naissance, fut le premier à gagner plus d'un million de livres sterling en compétition ?",
+        "propositions": [
+            "Hickstead",
+            "Baloubet du Rouet",
+            "Milton",
+            "Big Ben"
+        ],
+        "reponse": "Milton",
+        "difficulty": 9,
+        "theme": "Chevaux célèbres",
+        "explanation": "Milton, avec son style spectaculaire, a été une immense star du saut d'obstacles à la fin des années 80 et au début des années 90. Hickstead, Baloubet du Rouet et Big Ben sont d'autres cracks de la discipline."
+    },
+    {
+        "id": 108,
+        "question": "Quelle jument, servant dans le corps des Marines durant la guerre de Corée, fut promue sergent pour avoir effectué 51 voyages en solo pour ravitailler les troupes en munitions ?",
+        "propositions": [
+            "GI Jane",
+            "Flicka",
+            "Sergeant Reckless",
+            "Dolly"
+        ],
+        "reponse": "Sergeant Reckless",
+        "difficulty": 10,
+        "theme": "Chevaux célèbres",
+        "explanation": "La jument 'Reckless' ('Téméraire') est une héroïne de guerre décorée, qui a appris seule les trajets pour ravitailler les postes avancés sous le feu ennemi."
+    },
+    {
+        "id": 109,
+        "question": "Au début du XXe siècle, comment s'appelait ce cheval allemand qui défraya la chronique, car son propriétaire affirmait qu'il savait compter et faire des calculs ?",
+        "propositions": [
+            "Kluger Hans (Hans le Malin)",
+            "Wunderpferd (Cheval Miracle)",
+            "Doktor Pferd (Docteur Cheval)",
+            "Zahlpferd (Cheval Compteur)"
+        ],
+        "reponse": "Kluger Hans (Hans le Malin)",
+        "difficulty": 10,
+        "theme": "Chevaux célèbres",
+        "explanation": "L'affaire 'Hans le Malin' a passionné les scientifiques. Il fut prouvé plus tard que le cheval ne calculait pas, mais réagissait à des signaux corporels inconscients de son propriétaire."
+    },
+    {
+        "id": 110,
+        "question": "Quel étalon est considéré comme l'un des trois fondateurs de la race des pur-sang anglais, dont descendent aujourd'hui 95% des chevaux de course ?",
+        "propositions": [
+            "Eclipse",
+            "Herod",
+            "Darley Arabian",
+            "Man o' War"
+        ],
+        "reponse": "Darley Arabian",
+        "difficulty": 10,
+        "theme": "Chevaux célèbres",
+        "explanation": "Les trois étalons fondateurs, à l'origine de tous les pur-sang actuels, sont Darley Arabian, Godolphin Arabian et Byerley Turk. Eclipse et Herod sont des descendants prestigieux, mais pas des fondateurs."
+    },
+    {
+        "id": 111,
+        "question": "Quelle reine du Royaume-Uni, décédée en 2022, était célèbre pour sa passion des chevaux, son élevage de pur-sang et sa présence annuelle aux courses d'Ascot ?",
+        "propositions": [
+            "La reine Victoria",
+            "La reine mère Elizabeth",
+            "La reine Élisabeth II",
+            "La reine Anne"
+        ],
+        "reponse": "La reine Élisabeth II",
+        "difficulty": 2,
+        "theme": "Personnalités et chevaux",
+        "explanation": "La reine Élisabeth II était une passionnée reconnue, cavalière émérite et propriétaire d'une écurie de course prestigieuse. Les autres reines citées ne sont pas spécifiquement connues pour cet amour des chevaux aussi marqué."
+    },
+    {
+        "id": 112,
+        "question": "Quel acteur et réalisateur américain, icône du western, était un cavalier accompli, montant ses propres chevaux dans la plupart de ses films ?",
+        "propositions": [
+            "Marlon Brando",
+            "John Wayne",
+            "James Dean",
+            "Kirk Douglas"
+        ],
+        "reponse": "John Wayne",
+        "difficulty": 3,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Surnommé 'The Duke', John Wayne était indissociable de l'image du cow-boy et était un cavalier très expérimenté, contrairement à beaucoup d'autres acteurs de westerns."
+    },
+    {
+        "id": 113,
+        "question": "Quel écuyer en chef du Cadre Noir de Saumur, mort en 1964, est considéré comme une figure majeure de l'équitation de tradition française du XXe siècle ?",
+        "propositions": [
+            "François Baucher",
+            "Nuno Oliveira",
+            "Le colonel Danloux",
+            "Le colonel de Saint-André"
+        ],
+        "reponse": "Le colonel de Saint-André",
+        "difficulty": 4,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Le colonel de Saint-André a marqué le Cadre Noir et l'équitation française par sa recherche de la légèreté. Baucher est un grand maître du XIXe siècle et Nuno Oliveira un célèbre écuyer portugais."
+    },
+    {
+        "id": 114,
+        "question": "Quel animateur de télévision français, célèbre pour 'La Carte aux Trésors', est aussi un passionné d'équitation et propriétaire de chevaux ?",
+        "propositions": [
+            "Jean-Luc Reichmann",
+            "Nagui",
+            "Cyril Féraud",
+            "Julien Lepers"
+        ],
+        "reponse": "Cyril Féraud",
+        "difficulty": 4,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Cyril Féraud est un véritable passionné, qui possède des trotteurs de course. Nagui est également propriétaire de chevaux de course, mais Cyril Féraud communique plus largement sur sa passion."
+    },
+    {
+        "id": 115,
+        "question": "Quelle cavalière, fille de la princesse Caroline de Monaco, a participé à des compétitions de saut d'obstacles de niveau international ?",
+        "propositions": [
+            "Pauline Ducruet",
+            "Charlotte Casiraghi",
+            "Alexandra de Hanovre",
+            "Camille Gottlieb"
+        ],
+        "reponse": "Charlotte Casiraghi",
+        "difficulty": 5,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Charlotte Casiraghi, petite-fille de Grace Kelly, est une cavalière de bon niveau qui a participé à de nombreuses compétitions de CSO, souvent en tant qu'égérie de la marque Gucci."
+    },
+    {
+        "id": 116,
+        "question": "Quel célèbre chanteur et acteur français était un grand amateur de chevaux et possédait un haras en Normandie où il élevait des trotteurs ?",
+        "propositions": [
+            "Johnny Hallyday",
+            "Jean Gabin",
+            "Yves Montand",
+            "Charles Aznavour"
+        ],
+        "reponse": "Jean Gabin",
+        "difficulty": 5,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Jean Gabin, après sa carrière d'acteur, s'est consacré à l'agriculture et à l'élevage de chevaux, notamment des trotteurs, dans son domaine de 'La Moncorgerie'."
+    },
+    {
+        "id": 117,
+        "question": "Quel homme politique russe actuel, connu pour son image d'homme d'action, a été photographié à de nombreuses reprises torse nu à cheval ?",
+        "propositions": [
+            "Dmitri Medvedev",
+            "Sergueï Lavrov",
+            "Vladimir Poutine",
+            "Mikhaïl Gorbatchev"
+        ],
+        "reponse": "Vladimir Poutine",
+        "difficulty": 6,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Les photos de Vladimir Poutine à cheval, souvent torse nu en Sibérie, font partie de sa communication politique visant à projeter une image de force et de virilité."
+    },
+    {
+        "id": 118,
+        "question": "Quel acteur, célèbre pour avoir incarné Superman, est devenu un fervent défenseur de la recherche sur les lésions de la moelle épinière après un grave accident d'équitation ?",
+        "propositions": [
+            "George Reeves",
+            "Christopher Reeve",
+            "Brandon Routh",
+            "Henry Cavill"
+        ],
+        "reponse": "Christopher Reeve",
+        "difficulty": 6,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Christopher Reeve est devenu tétraplégique en 1995 suite à une chute de cheval lors d'un concours complet. Il a ensuite consacré sa vie à la recherche médicale via sa fondation."
+    },
+    {
+        "id": 119,
+        "question": "Quelle cavalière de dressage allemande est la plus médaillée de l'histoire des Jeux Olympiques en équitation, avec un total de douze médailles dont sept en or ?",
+        "propositions": [
+            "Anky van Grunsven",
+            "Isabell Werth",
+            "Charlotte Dujardin",
+            "Jessica von Bredow-Werndl"
+        ],
+        "reponse": "Isabell Werth",
+        "difficulty": 7,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Isabell Werth est une légende vivante du dressage, avec une longévité et un palmarès inégalés. La néerlandaise Anky van Grunsven et la britannique Charlotte Dujardin sont également de très grandes championnes de la discipline."
+    },
+    {
+        "id": 120,
+        "question": "Quel ancien président des États-Unis était connu pour passer beaucoup de temps dans son ranch en Californie, où il aimait monter à cheval ?",
+        "propositions": [
+            "John F. Kennedy",
+            "Ronald Reagan",
+            "Bill Clinton",
+            "Franklin D. Roosevelt"
+        ],
+        "reponse": "Ronald Reagan",
+        "difficulty": 7,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Ancien acteur de westerns, Ronald Reagan aimait entretenir son image de cow-boy dans son 'Rancho del Cielo', ce qui faisait partie de sa communication politique."
+    },
+    {
+        "id": 121,
+        "question": "Quel membre de la famille royale britannique, fille de la reine Élisabeth II, a participé aux Jeux Olympiques de Montréal en 1976 dans l'épreuve du concours complet ?",
+        "propositions": [
+            "Le prince Charles",
+            "La princesse Anne",
+            "Le prince Andrew",
+            "Le prince Edward"
+        ],
+        "reponse": "La princesse Anne",
+        "difficulty": 8,
+        "theme": "Personnalités et chevaux",
+        "explanation": "La princesse Anne est une cavalière de très haut niveau, championne d'Europe de concours complet en 1971. Sa fille, Zara Phillips, est également devenue championne du monde et médaillée olympique dans la même discipline."
+    },
+    {
+        "id": 122,
+        "question": "Quel pionnier du cinéma comique muet, célèbre pour ses cascades, était également un cavalier et joueur de polo accompli ?",
+        "propositions": [
+            "Buster Keaton",
+            "Harold Lloyd",
+            "Charlie Chaplin",
+            "Douglas Fairbanks"
+        ],
+        "reponse": "Douglas Fairbanks",
+        "difficulty": 8,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Douglas Fairbanks, star des films de cape et d'épée comme 'Le Signe de Zorro', était un grand sportif et un excellent cavalier, ce qui lui permettait de réaliser lui-même de nombreuses cascades."
+    },
+    {
+        "id": 123,
+        "question": "Quel écuyer portugais du XXe siècle, maître de l'équitation de tradition, est célèbre pour sa phrase : 'Demandez souvent, contentez-vous de peu, récompensez beaucoup' ?",
+        "propositions": [
+            "Dom Duarte II",
+            "Salomon de la Broue",
+            "Nuno Oliveira",
+            "François Robichon de La Guérinière"
+        ],
+        "reponse": "Nuno Oliveira",
+        "difficulty": 9,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Nuno Oliveira est l'un des plus grands maîtres de l'équitation du XXe siècle, prônant une équitation d'art et de légèreté. La Guérinière et de la Broue sont des maîtres français plus anciens."
+    },
+    {
+        "id": 124,
+        "question": "Quel homme d'affaires et richissime chef religieux est le propriétaire de l'écurie de course Godolphin, l'une des plus puissantes au monde ?",
+        "propositions": [
+            "Le prince Al-Walid ben Talal",
+            "L'Aga Khan IV",
+            "Le sultan de Brunei",
+            "Le Cheikh Mohammed ben Rachid Al Maktoum"
+        ],
+        "reponse": "Le Cheikh Mohammed ben Rachid Al Maktoum",
+        "difficulty": 9,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Le Cheikh Mohammed, émir de Dubaï, est le fondateur de l'écurie Godolphin. L'Aga Khan IV est également un très grand propriétaire-éleveur, mais son écurie porte son nom."
+    },
+    {
+        "id": 125,
+        "question": "Quel artiste-peintre et sculpteur, connu pour ses œuvres surréalistes, a consacré une partie importante de son travail à la représentation du cheval ?",
+        "propositions": [
+            "Pablo Picasso",
+            "Salvador Dalí",
+            "Joan Miró",
+            "Marc Chagall"
+        ],
+        "reponse": "Salvador Dalí",
+        "difficulty": 10,
+        "theme": "Personnalités et chevaux",
+        "explanation": "Le cheval est un thème récurrent chez Dalí, souvent représenté avec des formes étirées ou des tiroirs, comme dans 'La Tentation de Saint Antoine'. Picasso a également peint des chevaux, notamment dans 'Guernica'."
+    },
+    {
+        "id": 126,
+        "question": "Quel célèbre constructeur de voitures de sport italien a pour emblème un 'cheval cabré' (cavallino rampante) noir sur fond jaune ?",
+        "propositions": [
+            "Lamborghini",
+            "Maserati",
+            "Alfa Romeo",
+            "Ferrari"
+        ],
+        "reponse": "Ferrari",
+        "difficulty": 2,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Le 'cavallino rampante' est l'emblème mondialement connu de Ferrari. Le logo de Lamborghini est un taureau, celui de Maserati un trident, et celui d'Alfa Romeo une croix et un serpent."
+    },
+    {
+        "id": 127,
+        "question": "Comment appelle-t-on traditionnellement le manège de fête foraine où les enfants montent sur des chevaux qui tournent en musique ?",
+        "propositions": [
+            "Une grande roue",
+            "Un carrousel de chevaux de bois",
+            "Des montagnes russes",
+            "Un auto-tamponneur"
+        ],
+        "reponse": "Un carrousel de chevaux de bois",
+        "difficulty": 3,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Le carrousel, ou manège de chevaux de bois, est une attraction foraine traditionnelle. Les autres propositions sont d'autres types d'attractions."
+    },
+    {
+        "id": 128,
+        "question": "Quelle unité de puissance, couramment utilisée pour les moteurs, fut créée par James Watt pour comparer la force de ses machines à vapeur à celle d'un cheval ?",
+        "propositions": [
+            "Le Watt",
+            "Le Joule",
+            "Le Newton",
+            "Le cheval-vapeur"
+        ],
+        "reponse": "Le cheval-vapeur",
+        "difficulty": 3,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Le cheval-vapeur (ch ou CV) a été défini pour que les clients de James Watt puissent visualiser la puissance de ses machines. Le Watt est une autre unité de puissance, le Joule une unité d'énergie et le Newton une unité de force."
+    },
+    {
+        "id": 129,
+        "question": "Quelle célèbre 'pony car' américaine, lancée en 1964, arbore un cheval au galop comme logo ?",
+        "propositions": [
+            "Chevrolet Camaro",
+            "Dodge Challenger",
+            "Ford Mustang",
+            "Pontiac Firebird"
+        ],
+        "reponse": "Ford Mustang",
+        "difficulty": 4,
+        "theme": "Chevaux mécaniques",
+        "explanation": "La Ford Mustang a donné son nom à la catégorie des 'pony cars'. Le logo de la Camaro est un blason, celui de la Challenger le nom de la marque, et celui de la Firebird un oiseau de feu."
+    },
+    {
+        "id": 130,
+        "question": "Le cheval cabré de Ferrari était à l'origine l'emblème personnel peint sur l'avion de quel héros de l'aviation italienne de la Première Guerre mondiale ?",
+        "propositions": [
+            "Gabriele D'Annunzio",
+            "Francesco Baracca",
+            "Italo Balbo",
+            "Arturo Ferrarin"
+        ],
+        "reponse": "Francesco Baracca",
+        "difficulty": 5,
+        "theme": "Chevaux mécaniques",
+        "explanation": "La mère de l'aviateur Francesco Baracca a suggéré à Enzo Ferrari d'adopter l'emblème de son fils, lui assurant que cela lui porterait chance."
+    },
+    {
+        "id": 131,
+        "question": "En gymnastique artistique, quel agrès, que les femmes et les hommes franchissent après une course d'élan et un saut sur un tremplin, doit son nom à l'animal ?",
+        "propositions": [
+            "La poutre",
+            "Les barres asymétriques",
+            "Les anneaux",
+            "Le saut de cheval"
+        ],
+        "reponse": "Le saut de cheval",
+        "difficulty": 5,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Le saut de cheval tire son nom de la forme de l'agrès originel, qui ressemblait à un corps de cheval sans tête ni jambes."
+    },
+    {
+        "id": 132,
+        "question": "Le cheval qui figure au centre du logo du constructeur allemand Porsche est issu des armoiries de quelle ville, siège de l'entreprise ?",
+        "propositions": [
+            "Berlin",
+            "Munich",
+            "Stuttgart",
+            "Hambourg"
+        ],
+        "reponse": "Stuttgart",
+        "difficulty": 6,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Le nom de la ville de Stuttgart dérive de 'Stutengarten', qui signifie 'haras' en vieil allemand. Le cheval est donc le symbole historique de la ville."
+    },
+    {
+        "id": 133,
+        "question": "En plus du saut de cheval, sur quel autre agrès doté de deux poignées les gymnastes masculins exécutent-ils des mouvements circulaires ?",
+        "propositions": [
+            "Le cheval de frise",
+            "Le cheval sauteur",
+            "Le cheval d'arçons",
+            "Le cheval de voltige"
+        ],
+        "reponse": "Le cheval d'arçons",
+        "difficulty": 6,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Le cheval d'arçons, avec ses deux poignées (les arçons), est un agrès de gymnastique masculine. Le cheval de frise est un obstacle militaire défensif."
+    },
+    {
+        "id": 134,
+        "question": "Quelle compagnie de théâtre de rue nantaise, créatrice du Grand Éléphant, a conçu une créature monumentale et articulée nommée Long Ma, le Cheval Dragon ?",
+        "propositions": [
+            "Royal de luxe",
+            "La Machine",
+            "Générik Vapeur",
+            "Ilotopie"
+        ],
+        "reponse": "La Machine",
+        "difficulty": 7,
+        "theme": "Chevaux mécaniques",
+        "explanation": "La compagnie La Machine, dirigée par François Delarozière, est spécialisée dans la création de ces 'machines vivantes'. Royal de Luxe est une autre célèbre compagnie nantaise, connue pour ses Géants."
+    },
+    {
+        "id": 135,
+        "question": "Dans la série de science-fiction 'Westworld', les chevaux qui peuplent le parc d'attractions et que les visiteurs peuvent monter sont en réalité...",
+        "propositions": [
+            "Des clones parfaits",
+            "Des hologrammes",
+            "Des robots appelés 'hôtes'",
+            "Des animaux cyborgs"
+        ],
+        "reponse": "Des robots appelés 'hôtes'",
+        "difficulty": 8,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Comme les humains du parc, les animaux de Westworld sont des 'hôtes', des créatures bio-mécaniques extrêmement réalistes, ce qui permet de les 'tuer' et de les réparer."
+    },
+    {
+        "id": 136,
+        "question": "Comment appelle-t-on l'appareil qui simule le galop d'un cheval de course et qui est utilisé pour l'entraînement physique et technique des jockeys ?",
+        "propositions": [
+            "Un cheval à bascule",
+            "Un 'Equicizer'",
+            "Un 'Jockey-robot'",
+            "Un simulateur de rodéo"
+        ],
+        "reponse": "Un 'Equicizer'",
+        "difficulty": 9,
+        "theme": "Chevaux mécaniques",
+        "explanation": "L'Equicizer est une machine d'entraînement mécanique qui reproduit les mouvements d'un cheval de course, permettant aux jockeys de travailler leur position, leur équilibre et leur endurance."
+    },
+    {
+        "id": 137,
+        "question": "Quel inventeur français du XVIIIe siècle, célèbre pour son 'Canard digérateur', créa également un cheval automate capable de manger, boire et digérer ?",
+        "propositions": [
+            "Nicolas-Joseph Cugnot",
+            "Les frères Montgolfier",
+            "Jacques de Vaucanson",
+            "Denis Papin"
+        ],
+        "reponse": "Jacques de Vaucanson",
+        "difficulty": 10,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Jacques de Vaucanson était un génie de l'automatisme. Bien que son cheval n'ait jamais été achevé, le projet était aussi célèbre que son canard ou son joueur de flûte."
+    },
+    {
+        "id": 138,
+        "question": "Quelle créature mécanique monumentale, déambulant sur les quais, a été l'une des stars de la cérémonie d'ouverture des Jeux Olympiques de Paris 2024 ?",
+        "propositions": [
+            "Un coq d'acier",
+            "Un lion doré",
+            "Un cheval blanc géant",
+            "Une Marianne de bronze"
+        ],
+        "reponse": "Un cheval blanc géant",
+        "difficulty": 5,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Un cheval mécanique géant, avançant au pas, a été l'un des moments forts du spectacle sur la Seine, symbolisant à la fois la tradition équestre française et l'innovation technologique."
+    },
+    {
+        "id": 139,
+        "question": "Par quelle célèbre compagnie nantaise, connue pour ses machines de spectacle monumentales, le cheval mécanique des JO de Paris 2024 a-t-il été créé ?",
+        "propositions": [
+            "Le Puy du Fou",
+            "Royal de luxe",
+            "La Machine",
+            "Le Cirque du Soleil"
+        ],
+        "reponse": "La Machine",
+        "difficulty": 7,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Le savoir-faire unique de la compagnie La Machine, déjà célèbre pour son Grand Éléphant ou son Minotaure, a été mis à contribution pour cette création olympique."
+    },
+    {
+        "id": 140,
+        "question": "Pendant la cérémonie d'ouverture, le tableau mettant en scène le cheval mécanique géant était un hommage à quelle période de foisonnement artistique et technologique à Paris ?",
+        "propositions": [
+            "La Renaissance",
+            "Le Siècle des Lumières",
+            "La Belle Époque",
+            "Les Années Folles"
+        ],
+        "reponse": "La Belle Époque",
+        "difficulty": 8,
+        "theme": "Chevaux mécaniques",
+        "explanation": "Le cheval mécanique évoquait l'esthétique et l'inventivité de la Belle Époque (fin XIXe - 1914), une période marquée par les Expositions Universelles, les débuts du cinéma et des constructions comme la Tour Eiffel."
+    }
+]

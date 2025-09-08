@@ -28,6 +28,10 @@ function App() {
   const [currentUserData, setCurrentUserData] = useState(null);
   const [questionsAskedCount, setQuestionsAskedCount] = useState(0);
   const [isGameComplete, setIsGameComplete] = useState(false);
+  const [explanation, setExplanation] = useState('');
+  const [isPlayingImpossibleQuiz, setIsPlayingImpossibleQuiz] = useState(false);
+  const [promptToPlayImpossible, setPromptToPlayImpossible] = useState(false);
+  const [showOverrideButton, setShowOverrideButton] = useState(false);
 
   const modeButtonsRef = useRef([]);
   const nextQuestionButtonRef = useRef(null);
@@ -47,43 +51,55 @@ function App() {
     if (!questions.length || !userData) return;
 
     setIsReadyForNextQuestion(false);
+    setExplanation('');
+    setShowOverrideButton(false);
 
-    // Questions answered correctly in any mode
-    const answeredCorrectlyMap = new Map(userData.correctlyAnsweredQuestions.map(q => [q.id, q.mode]));
+    let questionPool;
 
-    // Filter questions not yet answered correctly in CASH mode
-    let questionsToAsk = questions.filter(q => answeredCorrectlyMap.get(q.id) !== 'cash');
+    if (isPlayingImpossibleQuiz) {
+      const answeredCorrectlyMap = new Map(userData.correctlyAnsweredQuestions.map(q => [q.id, q.mode]));
+      questionPool = questions.filter(q =>
+        userData.impossibleQuestions.includes(q.id) &&
+        answeredCorrectlyMap.get(q.id) !== 'cash'
+      );
+    } else {
+      const answeredCorrectlyMap = new Map(userData.correctlyAnsweredQuestions.map(q => [q.id, q.mode]));
 
-    // Prioritize questions not answered at all, then those answered in lower modes
-    questionsToAsk.sort((a, b) => {
-      const modeA = answeredCorrectlyMap.get(a.id) || '';
-      const modeB = answeredCorrectlyMap.get(b.id) || '';
+      let questionsToAsk = questions.filter(q =>
+        answeredCorrectlyMap.get(q.id) !== 'cash' &&
+        !(userData.impossibleQuestions && userData.impossibleQuestions.includes(q.id))
+      );
 
-      const pointsA = MODE_POINTS[modeA] || 0;
-      const pointsB = MODE_POINTS[modeB] || 0;
+      questionsToAsk.sort((a, b) => {
+        const modeA = answeredCorrectlyMap.get(a.id) || '';
+        const modeB = answeredCorrectlyMap.get(b.id) || '';
+        const pointsA = MODE_POINTS[modeA] || 0;
+        const pointsB = MODE_POINTS[modeB] || 0;
+        return pointsA - pointsB;
+      });
 
-      return pointsA - pointsB; // Sort by lowest points first (not answered -> duo -> carre)
-    });
+      let reaskableIncorrectQuestions = userData.incorrectlyAnsweredQuestions.filter(item => {
+        return questionsAskedCount >= QUESTION_REASK_THRESHOLD;
+      }).map(item => questions.find(q => q.id === item.id));
 
-    // Re-introduce incorrectly answered questions after a threshold
-    let reaskableIncorrectQuestions = userData.incorrectlyAnsweredQuestions.filter(item => {
-      return questionsAskedCount >= QUESTION_REASK_THRESHOLD;
-    }).map(item => questions.find(q => q.id === item.id));
+      reaskableIncorrectQuestions = reaskableIncorrectQuestions.filter(Boolean);
 
-    reaskableIncorrectQuestions = reaskableIncorrectQuestions.filter(Boolean);
+      questionPool = [...new Set([...questionsToAsk, ...reaskableIncorrectQuestions])];
+    }
 
-    // Combine and ensure no duplicates
-    const finalQuestionPool = [...new Set([...questionsToAsk, ...reaskableIncorrectQuestions])];
-
-    if (finalQuestionPool.length === 0) {
-      setCurrentQuestion(null);
-      setFeedback('Félicitations ! Vous avez répondu correctement à toutes les questions en mode Cash !');
-      setIsGameComplete(true);
+    if (questionPool.length === 0) {
+      if (!isPlayingImpossibleQuiz && userData.impossibleQuestions && userData.impossibleQuestions.length > 0) {
+        setPromptToPlayImpossible(true);
+      } else {
+        setCurrentQuestion(null);
+        setFeedback('Félicitations ! Vous avez terminé le quiz !');
+        setIsGameComplete(true);
+      }
       return;
     }
 
-    const randomIndex = Math.floor(Math.random() * finalQuestionPool.length);
-    const nextQuestion = finalQuestionPool[randomIndex];
+    const randomIndex = Math.floor(Math.random() * questionPool.length);
+    const nextQuestion = questionPool[randomIndex];
 
     setCurrentQuestion(nextQuestion);
     setSelectedMode(null);
@@ -92,7 +108,7 @@ function App() {
     setFocusedModeButtonIndex(0);
     setQuestionsAskedCount(prev => prev + 1);
     setIsGameComplete(false);
-  }, [questions, questionsAskedCount]);
+  }, [questions, questionsAskedCount, isPlayingImpossibleQuiz]);
 
   const handleUsernameSubmit = useCallback(() => {
     if (username.trim() === '') return;
@@ -103,6 +119,7 @@ function App() {
         score: 0,
         correctlyAnsweredQuestions: [], // Now stores {id, mode}
         incorrectlyAnsweredQuestions: [],
+        impossibleQuestions: [],
       };
     }
     setCurrentUserData(userData);
@@ -125,21 +142,6 @@ function App() {
           e.preventDefault();
           if (modeButtonsRef.current[focusedModeButtonIndex]) {
             modeButtonsRef.current[focusedModeButtonIndex].click();
-          }
-        }
-      } else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-        if (quizStarted && !selectedMode && !hasAnswered) {
-          e.preventDefault();
-          const numButtons = modeButtonsRef.current.length;
-          let newIndex = focusedModeButtonIndex;
-          if (e.key === 'ArrowRight') {
-            newIndex = (focusedModeButtonIndex + 1) % numButtons;
-          } else if (e.key === 'ArrowLeft') {
-            newIndex = (focusedModeButtonIndex - 1 + numButtons) % numButtons;
-          }
-          setFocusedModeButtonIndex(newIndex);
-          if (modeButtonsRef.current[newIndex]) {
-            modeButtonsRef.current[newIndex].focus();
           }
         }
       }
@@ -166,6 +168,7 @@ function App() {
     let pointsEarned = 0;
 
     if (isCorrect) {
+      setShowOverrideButton(false);
       const currentQuestionId = currentQuestion.id;
       const previousAnswer = updatedUserData.correctlyAnsweredQuestions.find(q => q.id === currentQuestionId);
 
@@ -192,6 +195,7 @@ function App() {
       updatedUserData.incorrectlyAnsweredQuestions = updatedUserData.incorrectlyAnsweredQuestions.filter(item => item.id !== currentQuestionId);
 
     } else {
+      setShowOverrideButton(true);
       setFeedback('Mauvaise réponse. La bonne réponse était : ' + currentQuestion.reponse);
 
       const existingIncorrectIndex = updatedUserData.incorrectlyAnsweredQuestions.findIndex(item => item.id === currentQuestion.id);
@@ -203,6 +207,12 @@ function App() {
       // Ensure it's not in correctly answered if it was there for some reason
       updatedUserData.correctlyAnsweredQuestions = updatedUserData.correctlyAnsweredQuestions.filter(q => q.id !== currentQuestion.id);
       setQuestionsAskedCount(0);
+    }
+
+    if (currentQuestion.explanation) {
+      setExplanation(currentQuestion.explanation);
+    } else {
+      setExplanation('');
     }
 
     setCurrentUserData(updatedUserData);
@@ -220,8 +230,80 @@ function App() {
     }, FEEDBACK_DISPLAY_TIME);
   };
 
+  const handleOverrideAnswer = () => {
+    if (!currentUserData || !currentQuestion || !selectedMode) return;
+
+    let updatedUserData = { ...currentUserData };
+
+    // Remove from incorrectly answered
+    updatedUserData.incorrectlyAnsweredQuestions = updatedUserData.incorrectlyAnsweredQuestions.filter(item => item.id !== currentQuestion.id);
+
+    // Add to correctly answered & update score
+    const currentQuestionId = currentQuestion.id;
+    const previousAnswer = updatedUserData.correctlyAnsweredQuestions.find(q => q.id === currentQuestionId);
+
+    const currentModePoints = MODE_POINTS[selectedMode];
+    const previousModePoints = previousAnswer ? MODE_POINTS[previousAnswer.mode] : 0;
+
+    let pointsEarned = 0;
+    if (currentModePoints > previousModePoints) {
+        pointsEarned = currentModePoints - previousModePoints;
+        updatedUserData.score += pointsEarned;
+
+        if (previousAnswer) {
+            updatedUserData.correctlyAnsweredQuestions = updatedUserData.correctlyAnsweredQuestions.map(q =>
+                q.id === currentQuestionId ? { id: currentQuestionId, mode: selectedMode } : q
+            );
+        } else {
+            updatedUserData.correctlyAnsweredQuestions.push({ id: currentQuestionId, mode: selectedMode });
+        }
+    }
+
+    // Update state and localStorage
+    setCurrentUserData(updatedUserData);
+    setScore(updatedUserData.score);
+
+    const newHistory = { ...userHistory, [username]: updatedUserData };
+    localStorage.setItem('quizUserHistory', JSON.stringify(newHistory));
+    setUserHistory(newHistory);
+
+    // Update feedback and hide button
+    setFeedback('La question est maintenant considérée comme correcte. Vous avez gagné ' + pointsEarned + ' points.');
+    setShowOverrideButton(false);
+  };
+
   const handleModeSelection = (mode) => {
     setSelectedMode(mode);
+  };
+
+  const handleImpossibleQuestion = () => {
+    if (!currentUserData || !currentQuestion) return;
+
+    const updatedUserData = {
+      ...currentUserData,
+      impossibleQuestions: [...currentUserData.impossibleQuestions, currentQuestion.id]
+    };
+
+    setCurrentUserData(updatedUserData);
+
+    const newHistory = { ...userHistory, [username]: updatedUserData };
+    localStorage.setItem('quizUserHistory', JSON.stringify(newHistory));
+    setUserHistory(newHistory);
+
+    selectRandomQuestion(updatedUserData);
+  };
+
+  const startImpossibleQuiz = () => {
+    setPromptToPlayImpossible(false);
+    setIsPlayingImpossibleQuiz(true);
+    selectRandomQuestion(currentUserData);
+  };
+
+  const handleDeclineImpossibleQuiz = () => {
+    setPromptToPlayImpossible(false);
+    setCurrentQuestion(null);
+    setFeedback('Félicitations ! Vous avez répondu correctement à toutes les questions en mode Cash !');
+    setIsGameComplete(true);
   };
 
   const handleResetGame = useCallback(() => {
@@ -230,6 +312,7 @@ function App() {
         score: 0,
         correctlyAnsweredQuestions: [],
         incorrectlyAnsweredQuestions: [],
+        impossibleQuestions: [],
       };
       const newHistory = { ...userHistory, [username]: newUserData };
       localStorage.setItem('quizUserHistory', JSON.stringify(newHistory));
@@ -273,58 +356,81 @@ function App() {
               <button onClick={handleResetGame}>Réinitialiser la partie</button>
             </div>
           ) : (
-            currentQuestion ? (
+            promptToPlayImpossible ? (
               <div>
-                <Question questionData={currentQuestion} />
-                {!selectedMode && !hasAnswered ? (
-                  <div className="mode-selection">
-                    <p>Choisissez un mode de jeu :</p>
-                    <button
-                      ref={el => modeButtonsRef.current[0] = el}
-                      onClick={() => handleModeSelection('carre')}
-                      className={focusedModeButtonIndex === 0 ? 'focused' : ''}
-                    >
-                      Carré
-                    </button>
-                    <button
-                      ref={el => modeButtonsRef.current[1] = el}
-                      onClick={() => handleModeSelection('duo')}
-                      className={focusedModeButtonIndex === 1 ? 'focused' : ''}
-                    >
-                      Duo
-                    </button>
-                    <button
-                      ref={el => modeButtonsRef.current[2] = el}
-                      onClick={() => handleModeSelection('cash')}
-                      className={focusedModeButtonIndex === 2 ? 'focused' : ''}
-                    >
-                      Cash
-                    </button>
-                  </div>
-                ) : (
-                  selectedMode && (
-                    <Reponses
-                      propositions={currentQuestion.propositions}
-                      reponseCorrecte={currentQuestion.reponse}
-                      handleAnswer={(isCorrect) => handleAnswer(isCorrect, selectedMode)}
-                      mode={selectedMode}
-                      hasAnswered={hasAnswered}
-                    />
-                  )
-                )}
-                {feedback && <p className="feedback">{feedback}</p>}
-                {hasAnswered && (
-                  <button
-                    ref={nextQuestionButtonRef}
-                    onClick={() => selectRandomQuestion(currentUserData)}
-                    disabled={!isReadyForNextQuestion}
-                  >
-                    Question Suivante
-                  </button>
-                )}
+                <p>Vous avez répondu à toutes les questions. Voulez-vous maintenant jouer les questions marquées comme 'impossibles' ?</p>
+                <button onClick={startImpossibleQuiz}>Oui</button>
+                <button onClick={handleDeclineImpossibleQuiz}>Non</button>
               </div>
             ) : (
-              <p>Chargement des questions ou toutes les questions ont été répondues.</p>
+              currentQuestion ? (
+                <div>
+                  <Question questionData={currentQuestion} />
+                  {!selectedMode && !hasAnswered ? (
+                    <div className="mode-selection">
+                      <p>Choisissez un mode de jeu :</p>
+                      <button
+                        ref={el => modeButtonsRef.current[0] = el}
+                        onClick={() => handleModeSelection('carre')}
+                        className={focusedModeButtonIndex === 0 ? 'focused' : ''}
+                      >
+                        Carré
+                      </button>
+                      <button
+                        ref={el => modeButtonsRef.current[1] = el}
+                        onClick={() => handleModeSelection('duo')}
+                        className={focusedModeButtonIndex === 1 ? 'focused' : ''}
+                      >
+                        Duo
+                      </button>
+                      <button
+                        ref={el => modeButtonsRef.current[2] = el}
+                        onClick={() => handleModeSelection('cash')}
+                        className={focusedModeButtonIndex === 2 ? 'focused' : ''}
+                      >
+                        Cash
+                      </button>
+                      <button
+                        ref={el => modeButtonsRef.current[3] = el}
+                        onClick={handleImpossibleQuestion}
+                        className={focusedModeButtonIndex === 3 ? 'focused' : ''}
+                      >
+                        Impossible
+                      </button>
+                    </div>
+                  ) : (
+                    selectedMode && (
+                      <Reponses
+                        propositions={currentQuestion.propositions}
+                        reponseCorrecte={currentQuestion.reponse}
+                        handleAnswer={(isCorrect) => handleAnswer(isCorrect, selectedMode)}
+                        mode={selectedMode}
+                        hasAnswered={hasAnswered}
+                      />
+                    )
+                  )}
+                  {feedback && <p className="feedback">{feedback}</p>}
+                  {explanation && <p className="explanation">{explanation}</p>}
+                  {hasAnswered && (
+                    <div>
+                      <button
+                        ref={nextQuestionButtonRef}
+                        onClick={() => selectRandomQuestion(currentUserData)}
+                        disabled={!isReadyForNextQuestion}
+                      >
+                        Question Suivante
+                      </button>
+                      {showOverrideButton && (
+                        <button onClick={handleOverrideAnswer}>
+                          Forcer la bonne réponse
+                        </button>
+                      )}
+                    </div>
+                  )}
+                </div>
+              ) : (
+                <p>Chargement des questions ou toutes les questions ont été répondues.</p>
+              )
             )
           )}
         </div>

@@ -31,6 +31,12 @@
   font-size: 1.2em;
 }
 
+.explanation {
+  margin-top: 10px;
+  font-style: italic;
+  color: #555;
+}
+
 .feedback.correct {
   color: green;
 }

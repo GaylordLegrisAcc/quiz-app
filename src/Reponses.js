@@ -2,11 +2,16 @@ import React, { useState, useEffect, useRef } from 'react';
 
 // Helper function to normalize strings for comparison
 const normalizeString = (str) => {
+  const stopWords = ['le', 'la', 'les', 'un', 'une', 'des', 'de', 'du', 'd\'', 'au', 'aux', 'à', 'l\''];
+  const regex = new RegExp(`\b(${stopWords.join('|')})\b`, 'g');
   return str
     .toLowerCase()
+    .replace(/œ/g, "oe")
     .normalize("NFD") // Normalize to decomposed form (e.g., é -> e + ´)
     .replace(/[̀-ͯ]/g, "") // Remove diacritics
+    .replace(/-/g, ' ') // replace hyphens with spaces
     .replace(/[.,/#!$%^&*;:{}=\-_`~()]/g, "") // Remove punctuation
+    .replace(regex, '')
     .replace(/\s+/g, " ") // Replace multiple spaces with single space
     .trim(); // Trim leading/trailing whitespace
 };
@@ -49,7 +54,7 @@ function Reponses({ propositions, reponseCorrecte, handleAnswer, mode, hasAnswer
 
   const handleButtonClick = (proposition) => {
     if (!hasAnswered) {
-      handleAnswer(proposition === reponseCorrecte, mode);
+      handleAnswer(normalizeString(proposition) === normalizeString(reponseCorrecte), mode);
     }
   };
 
